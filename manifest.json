@@ -1,11 +1,10 @@
 {
-  "name": "Dompetin — Manajemen Keuangan Pribadi",
-  "short_name": "Dompetin",
-  "version": "1.0.0",
-  "description": "Aplikasi pencatat keuangan, alokasi dana, target tabungan, pasar saham Indonesia (IDX), dan asisten AI Bang Domi — offline-ready.",
+  "name": "Daku — Manajemen Keuangan Pribadi",
+  "short_name": "Daku",
+  "version": "1.2.0",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#04020A",
   "theme_color": "#7C3AED",
-  "orientation": "portrait"
+  "description": "Aplikasi manajemen keuangan pribadi otomatis Online/Offline dengan Bang Domi multibahasa, 12 bahasa, dan pasar saham regional."
 }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Dompetin V1.0.0 — Manajemen Keuangan Pribadi</title>
+  <title>Daku V1.2.0 — Manajemen Keuangan Pribadi</title>
   <style>
     :root {
       --bg-base: #07050D;
@@ -1270,13 +1270,13 @@
       background: linear-gradient(145deg, rgba(124, 58, 237, 0.24), rgba(16, 185, 129, 0.12));
       border-color: rgba(167, 139, 250, 0.36);
     }
-    .sim-res-lbl { font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
+    .sim-res-lbl { font-size: 11px; color: var(--ink-muted); margin-bottom: 4px; }
     .sim-res-val { font-size: 16px; font-weight: 800; color: #fff; }
     @media (max-width: 640px) {
       .sim-results-grid { grid-template-columns: 1fr; }
     }
 
-    /* Dompetin custom vector logo inside brand-mark */
+    /* Daku custom vector logo inside brand-mark */
     .brand-mark {
       background: linear-gradient(145deg, #8B5CF6 0%, #6D28D9 55%, #06B6D4 100%) !important;
       padding: 6px;
@@ -1350,6 +1350,41 @@
       -webkit-overflow-scrolling: touch;
       touch-action: pan-y;
     }
+  
+    /* === SLEEK DARK SCROLLBARS (No harsh white bars) === */
+    .sidebar, .sidebar-nav {
+      scrollbar-width: none !important;
+      -ms-overflow-style: none !important;
+    }
+    .sidebar::-webkit-scrollbar,
+    .sidebar-nav::-webkit-scrollbar {
+      display: none !important;
+      width: 0 !important;
+      height: 0 !important;
+    }
+    * {
+      scrollbar-width: thin;
+      scrollbar-color: rgba(139, 92, 246, 0.28) transparent;
+    }
+    *::-webkit-scrollbar {
+      width: 5px;
+      height: 5px;
+    }
+    *::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    *::-webkit-scrollbar-thumb {
+      background: rgba(139, 92, 246, 0.28);
+      border-radius: 999px;
+    }
+    *::-webkit-scrollbar-thumb:hover {
+      background: rgba(139, 92, 246, 0.48);
+    }
+    *::-webkit-scrollbar-button {
+      display: none;
+      width: 0;
+      height: 0;
+    }
   </style>
 </head>
 <body>
@@ -1367,10 +1402,10 @@
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-brand">
         <div class="brand-left">
-          <div class="brand-mark" aria-label="Logo Dompetin"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3.5" y="7" width="25" height="19" rx="5.5" fill="rgba(255,255,255,0.16)" stroke="#FFFFFF" stroke-width="2"/><path d="M5.5 11.5L16 5L24.5 7" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="19" y="13.5" width="9.5" height="6" rx="3" fill="#0B0818" stroke="#FFFFFF" stroke-width="1.8"/><circle cx="22.4" cy="16.5" r="1.4" fill="#38BDF8"/></svg></div>
+          <div class="brand-mark" aria-label="Logo Daku"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3.5" y="7" width="25" height="19" rx="5.5" fill="rgba(255,255,255,0.16)" stroke="#FFFFFF" stroke-width="2"/><path d="M5.5 11.5L16 5L24.5 7" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="19" y="13.5" width="9.5" height="6" rx="3" fill="#0B0818" stroke="#FFFFFF" stroke-width="1.8"/><circle cx="22.4" cy="16.5" r="1.4" fill="#38BDF8"/></svg></div>
           <div>
-            <div class="brand-name">Dompet<span class="ai-badge">in</span></div>
-            <div class="brand-sub">Offline-Ready · V1.0.0</div>
+            <div class="brand-name">Daku</div>
+            <div class="brand-sub">Offline-Ready · V1.2.0</div>
           </div>
         </div>
         <button type="button" class="sidebar-close" id="sidebarClose" aria-label="Tutup menu"></button>
@@ -1427,7 +1462,7 @@
             <span class="status-dot" id="sidebarApiDot"></span>
             <span id="sidebarApiLabel">Mode Lokal</span>
           </div>
-          <div class="status-sub" id="sidebarApiSub">Asisten Dompetin siap</div>
+          <div class="status-sub" id="sidebarApiSub">Asisten Daku siap</div>
         </div>
       </div>
     </aside>
@@ -1438,7 +1473,7 @@
       <header class="topbar">
         <div class="topbar-left">
           <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu"></button>
-          <span class="mobile-brand">Dompetin</span>
+          <span class="mobile-brand">Daku</span>
           <div class="top-search">
             <span class="search-ic" data-icon="search"></span>
             <input type="text" id="globalSearch" placeholder="Cari transaksi atau kategori..." />
@@ -1629,7 +1664,7 @@
             <div class="progress-track" style="height:9px;background:rgba(255,255,255,0.08);border-radius:999px;overflow:hidden;">
               <div id="budgetProgressBar" style="height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,#10B981,#34D399);transition:width 0.55s var(--ease-spring),background 0.3s ease;"></div>
             </div>
-            <div style="display:flex;justify-content:space-between;gap:8px;margin-top:8px;font-size:11.5px;color:var(--text-muted);" class="tabular">
+            <div style="display:flex;justify-content:space-between;gap:8px;margin-top:8px;font-size:11.5px;color:var(--ink-muted);" class="tabular">
               <span id="budgetPctText">0% terpakai</span>
               <span id="budgetRemainText">Sisa: Rp 0</span>
             </div>
@@ -1717,8 +1752,8 @@
           <div class="ai-layout">
             <div class="ai-score-card stagger-1">
               <div>
-                <div style="font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:var(--violet-bright);font-weight:700;">Skor Kesehatan Finansial</div>
-                <div style="font-size:12px;color:var(--ink-secondary);margin-top:2px;">Dihitung langsung dari data Anda</div>
+                <div id="aiHealthTitle" style="font-size:11px;text-transform:uppercase;letter-spacing:0.08em;color:var(--violet-bright);font-weight:700;">Skor Kesehatan Finansial</div>
+                <div id="aiHealthSub" style="font-size:12px;color:var(--ink-secondary);margin-top:2px;">Dihitung langsung dari data Anda</div>
               </div>
               <div class="score-ring-wrap">
                 <canvas id="healthScoreCanvas" style="width:150px;height:150px;"></canvas>
@@ -1769,10 +1804,13 @@
               <h1 class="page-title">Dompet &amp; <span class="accent">Akun Keuangan</span></h1>
               <div class="page-sub">Pisahkan dana di berbagai bank, e-wallet, kas tunai, atau instrumen investasi agar tidak menumpuk di satu titik.</div>
             </div>
-            <button type="button" class="btn btn-primary" id="btnAddWallet">
-              <span class="ic" data-icon="plus"></span>
-              <span>Tambah Akun Baru</span>
-            </button>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn" id="btnOpenTransfer">Transfer Antar Dompet</button>
+              <button type="button" class="btn btn-primary" id="btnAddWallet">
+                <span class="ic" data-icon="plus"></span>
+                <span>Tambah Akun Baru</span>
+              </button>
+            </div>
           </div>
           <div class="wallets-grid" id="walletsGrid"></div>
           <section class="card">
@@ -1782,6 +1820,47 @@
                 <div class="card-subtitle">Gabungan saldo awal akun + arus kas transaksi per akun</div>
               </div>
               <div class="kpi-value tabular" id="walletsGrandTotal" style="margin:0;">Rp 0</div>
+            </div>
+          </section>
+
+          <!-- CATATAN UTANG & PIUTANG (OFFLINE) -->
+          <section class="card stagger-3" id="debtsCard" style="margin-top:18px;">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Catatan Utang &amp; Piutang</h2>
+                <div class="card-subtitle">Pantau siapa yang berutang ke kamu atau kewajiban yang perlu dibayar</div>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;" class="tabular">
+                <span class="kpi-badge up" id="totalPiutangBadge">Piutang: Rp 0</span>
+                <span class="kpi-badge down" id="totalUtangBadge">Utang: Rp 0</span>
+              </div>
+            </div>
+            <div class="card-body">
+              <form id="debtForm" class="form-grid" style="margin-bottom:14px;">
+                <div class="form-group">
+                  <label for="debtType">Jenis</label>
+                  <select id="debtType">
+                    <option value="piutang">Piutang (Orang lain berutang ke saya)</option>
+                    <option value="utang">Utang (Saya berutang ke orang lain)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="debtPerson">Nama Orang / Pihak</label>
+                  <input type="text" id="debtPerson" placeholder="Contoh: Budi / Toko A" maxlength="40" required />
+                </div>
+                <div class="form-group">
+                  <label for="debtAmount">Nominal (Rp)</label>
+                  <input type="number" id="debtAmount" placeholder="100000" min="1" step="1000" inputmode="numeric" required />
+                </div>
+                <div class="form-group">
+                  <label for="debtDue">Jatuh Tempo (Opsional)</label>
+                  <input type="date" id="debtDue" />
+                </div>
+                <div class="form-group full" style="display:flex;justify-content:flex-end;">
+                  <button type="submit" class="btn btn-primary btn-sm">Simpan Catatan</button>
+                </div>
+              </form>
+              <div id="debtsList" style="display:flex;flex-direction:column;gap:8px;"></div>
             </div>
           </section>
         </section>
@@ -1892,8 +1971,60 @@
                   <div class="sim-res-val tabular" id="compFinalValue">Rp 0</div>
                 </div>
               </div>
-              <div style="font-size:11px;color:var(--text-muted);margin-top:10px;">
+              <div style="font-size:11px;color:var(--ink-muted);margin-top:10px;">
                 *Simulasi edukasi dengan compounding bulanan tetap (tidak termasuk pajak/inflasi). Bukan jaminan imbal hasil.
+              </div>
+            </div>
+          </section>
+
+          <!-- KALKULATOR DANA DARURAT & ZAKAT MAAL (OFFLINE) -->
+          <section class="card stagger-4" id="efZakatCard" style="margin-top:18px;">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Kalkulator Dana Darurat &amp; Zakat Maal</h2>
+                <div class="card-subtitle">Hitung target dana darurat ideal &amp; estimasi zakat maal 2,5% (offline)</div>
+              </div>
+              <span class="kpi-badge up">Edukasi</span>
+            </div>
+            <div class="card-body">
+              <div class="form-grid" style="margin-bottom:14px;">
+                <div class="form-group">
+                  <label for="efExpense">Pengeluaran Bulanan (Rp)</label>
+                  <input type="number" id="efExpense" value="3000000" min="0" step="100000" inputmode="numeric" />
+                </div>
+                <div class="form-group">
+                  <label for="efStatus">Status Tanggungan</label>
+                  <select id="efStatus">
+                    <option value="6">Lajang (6× pengeluaran)</option>
+                    <option value="9">Menikah (9× pengeluaran)</option>
+                    <option value="12">Berkeluarga (12× pengeluaran)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="zkWealth">Total Harta Bersih (Rp)</label>
+                  <input type="number" id="zkWealth" value="0" min="0" step="500000" inputmode="numeric" />
+                </div>
+                <div class="form-group">
+                  <label for="zkGoldPrice">Harga Emas / Gram Acuan (Rp)</label>
+                  <input type="number" id="zkGoldPrice" value="1850000" min="100000" step="50000" inputmode="numeric" />
+                </div>
+              </div>
+              <div class="sim-results-grid">
+                <div class="sim-res-box">
+                  <div class="sim-res-lbl">Target Dana Darurat Ideal</div>
+                  <div class="sim-res-val tabular" id="efTargetVal">Rp 0</div>
+                </div>
+                <div class="sim-res-box">
+                  <div class="sim-res-lbl">Nisab Zakat (85g Emas)</div>
+                  <div class="sim-res-val tabular" id="zkNisabVal">Rp 0</div>
+                </div>
+                <div class="sim-res-box highlight">
+                  <div class="sim-res-lbl" id="zkStatusLbl">Estimasi Zakat Maal (2,5%)</div>
+                  <div class="sim-res-val tabular" id="zkDueVal">Rp 0</div>
+                </div>
+              </div>
+              <div style="font-size:11px;color:var(--ink-muted);margin-top:10px;">
+                *Zakat maal dihitung 2,5% bila harta bersih yang mengendap 1 haul (1 tahun) mencapai nisab 85 gram emas.
               </div>
             </div>
           </section>
@@ -2382,7 +2513,7 @@
         <div style="background:rgba(0,0,0,0.26);border:1px solid var(--border-subtle);border-radius:12px;padding:10px 8px 6px;touch-action:none;">
           <canvas id="assetChartCanvas" width="560" height="240" style="width:100%;height:240px;display:block;cursor:crosshair;touch-action:none;"></canvas>
         </div>
-        <div class="input-hint" style="margin-top:6px;text-align:center;">Sentuh atau geser grafik untuk melihat harga &amp; waktu detail</div>
+        <div class="input-hint" id="chartModalHint" style="margin-top:6px;text-align:center;">Sentuh atau geser grafik untuk melihat harga &amp; waktu detail</div>
         <div class="gf-stats-grid tabular">
           <div class="gf-stat-row"><span class="gf-stat-lbl">Open</span><span class="gf-stat-val" id="gfOpen">-</span></div>
           <div class="gf-stat-row"><span class="gf-stat-lbl">Prev close</span><span class="gf-stat-val" id="gfPrevClose">-</span></div>
@@ -2396,11 +2527,50 @@
           <div class="gf-stat-row"><span class="gf-stat-lbl">Qtrly Div Amt</span><span class="gf-stat-val" id="gfQtrDiv">-</span></div>
         </div>
         <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;font-size:12px;">
-          <span style="color:var(--ink-muted);">Sinyal Edukasi:</span>
+          <span id="chartModalSigLbl" style="color:var(--ink-muted);">Sinyal Edukasi:</span>
           <strong id="chartStatSignal" style="color:var(--violet-bright);">-</strong>
         </div>
         <div class="input-hint" id="chartModalNote" style="margin-top:10px;">Grafik tren referensi/simulasi offline berbasis harga terakhir saat API historis tidak tersedia.</div>
       </div>
+    </div>
+  </div>
+
+  <!-- MODAL: TRANSFER ANTAR DOMPET -->
+  <div id="transferModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="transferModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="card-title" id="transferModalTitle">Transfer Antar Dompet</h3>
+        <button type="button" class="btn-ghost" id="closeTransferModal" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="transferForm">
+        <div class="modal-body">
+          <div class="form-grid">
+            <div class="form-group full">
+              <label for="tfFromWallet">Dari Dompet</label>
+              <select id="tfFromWallet" required></select>
+            </div>
+            <div class="form-group full">
+              <label for="tfToWallet">Ke Dompet</label>
+              <select id="tfToWallet" required></select>
+            </div>
+            <div class="form-group full">
+              <label for="tfAmount">Nominal Transfer (Rp)</label>
+              <input type="number" id="tfAmount" placeholder="150000" min="1" step="1000" inputmode="numeric" required />
+            </div>
+            <div class="form-group full">
+              <label for="tfNote">Catatan (Opsional)</label>
+              <input type="text" id="tfNote" placeholder="Contoh: Top-up E-Wallet bulanan" maxlength="50" />
+            </div>
+          </div>
+          <div style="font-size:11px;color:var(--ink-muted);margin-top:10px;">
+            Transfer memindahkan saldo antar dompet tanpa menambah angka pemasukan/pengeluaran bulanan.
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn" id="cancelTransferModal">Batal</button>
+          <button type="submit" class="btn btn-primary">Pindahkan Saldo</button>
+        </div>
+      </form>
     </div>
   </div>
 
@@ -2460,7 +2630,7 @@
         document.getElementById('sidebarClose').innerHTML = svgIcon('close', 16);
       }
 
-      const STORAGE_KEY = 'dompetin_finance_state_v2';
+      const STORAGE_KEY = 'daku_finance_state_v2';
       const ALLOCATION_PRESETS = {
         '503020': { ops: 50, emergency: 10, invest: 10, lifestyle: 30 },
         '40302010': { ops: 40, emergency: 20, invest: 30, lifestyle: 10 }
@@ -2471,6 +2641,24 @@
         { key: 'invest', label: 'Tabungan / Investasi', dest: 'Deposito / Emas / Saham', color: '#A78BFA' },
         { key: 'lifestyle', label: 'Self-Reward / Gaya Hidup', dest: 'E-Wallet / Hiburan', color: '#F43F5E' }
       ];
+
+      const BUCKET_I18N = {
+        id: { ops: ['Operasional Harian', 'Rekening Transaksi Utama'], emergency: ['Dana Darurat', 'Rekening Terpisah / RDPU'], invest: ['Tabungan / Investasi', 'Deposito / Emas / Saham'], life: ['Self-Reward / Gaya Hidup', 'Hiburan & Keinginan'] },
+        en: { ops: ['Daily Expenses', 'Main Checking Account'], emergency: ['Emergency Fund', 'Separate Savings / Money Market'], invest: ['Savings / Investing', 'Deposit / Gold / Stocks'], life: ['Self-Reward / Lifestyle', 'Leisure & Wants'] },
+        vi: { ops: ['Chi tiêu hằng ngày', 'Tài khoản giao dịch chính'], emergency: ['Quỹ khẩn cấp', 'Tài khoản tiết kiệm riêng'], invest: ['Tiết kiệm / Đầu tư', 'Gửi tiết kiệm / Vàng / Cổ phiếu'], life: ['Tự thưởng / Lối sống', 'Giải trí & Sở thích'] },
+        ja: { ops: ['日常の生活費', 'メイン口座'], emergency: ['緊急資金', '別口座・普通預金'], invest: ['貯蓄・投資', '定期・金・株式'], life: ['ご褒美・娯楽', '趣味・ライフスタイル'] },
+        zh: { ops: ['日常开支', '主力结算账户'], emergency: ['应急基金', '独立储蓄账户'], invest: ['储蓄/投资', '定存/黄金/股票'], life: ['奖励/生活方式', '娱乐与愿望'] },
+        ms: { ops: ['Operasi Harian', 'Akaun Transaksi Utama'], emergency: ['Dana Kecemasan', 'Akaun Simpanan Berasingan'], invest: ['Simpanan / Pelaburan', 'Deposit / Emas / Saham'], life: ['Ganjaran / Gaya Hidup', 'Hiburan & Kehendak'] },
+        ar: { ops: ['المصاريف اليومية', 'الحساب الرئيسي'], emergency: ['صندوق الطوارئ', 'حساب ادخار منفصل'], invest: ['الادخار / الاستثمار', 'وديعة / ذهب / أسهم'], life: ['المكافأة / نمط الحياة', 'الترفيه والرغبات'] },
+        th: { ops: ['ค่าใช้จ่ายประจำวัน', 'บัญชีหลัก'], emergency: ['เงินฉุกเฉิน', 'บัญชีออมแยก'], invest: ['ออม/ลงทุน', 'เงินฝาก/ทองคำ/หุ้น'], life: ['ให้รางวัลตัวเอง/ไลฟ์สไตล์', 'บันเทิงและความต้องการ'] },
+        tl: { ops: ['Araw-araw na Gastos', 'Pangunahing Account'], emergency: ['Emergency Fund', 'Hiwalay na Savings'], invest: ['Ipon / Investment', 'Deposit / Ginto / Stocks'], life: ['Self-Reward / Lifestyle', 'Libangan at Kagustuhan'] }
+      };
+      function getBucketText(b) {
+        const lang = (typeof getAppLang === 'function') ? getAppLang() : ((state && state.uiSettings && state.uiSettings.lang) || 'id');
+        const map = BUCKET_I18N[lang] || BUCKET_I18N.en;
+        const t = map[b.key];
+        return t ? { label: t[0], dest: t[1] } : { label: b.label, dest: b.dest };
+      }
       const CATEGORY_COLORS = {
         'Kebutuhan Pokok': '#8B5CF6',
         'Tagihan': '#6366F1',
@@ -2496,6 +2684,80 @@
         { q: 'Harga adalah apa yang Anda bayar; nilai adalah apa yang Anda dapatkan.', a: 'Warren Buffett' },
         { q: 'Langkah terbaik untuk masa depan yang tenang adalah mengatur arus kas hari ini dengan sadar.', a: 'Confucius' }
       ];
+
+      const FINANCE_QUOTES_I18N = {
+        id: FINANCE_QUOTES,
+        en: [
+          { q: 'Do not save what is left after spending, but spend what is left after saving.', a: 'Warren Buffett' },
+          { q: 'Beware of little expenses; a small leak will sink a great ship.', a: 'Benjamin Franklin' },
+          { q: 'Wealth is what you do not see — options kept for the future.', a: 'Morgan Housel' },
+          { q: 'It is not how much money you make, but how much money you keep and grow.', a: 'Robert Kiyosaki' },
+          { q: 'It is not the man who has too little, but the man who craves more, that is poor.', a: 'Seneca' },
+          { q: 'Compound interest is the eighth wonder of the world; he who understands it, earns it.', a: 'Albert Einstein' },
+          { q: 'Know what you own, and know why you own it.', a: 'Peter Lynch' },
+          { q: 'The big money is not in the buying and the selling, but in the waiting.', a: 'Charlie Munger' },
+          { q: 'A budget is telling your money where to go instead of wondering where it went.', a: 'Dave Ramsey' },
+          { q: 'A part of all you earn is yours to keep.', a: 'George S. Clason' },
+          { q: 'Never spend your money before you have it.', a: 'Thomas Jefferson' },
+          { q: 'Rule No. 1: Never lose money. Rule No. 2: Never forget rule No. 1.', a: 'Warren Buffett' }
+        ],
+        vi: [
+          { q: 'Đừng tiết kiệm những gì còn lại sau khi chi tiêu, hãy chi tiêu những gì còn lại sau khi tiết kiệm.', a: 'Warren Buffett' },
+          { q: 'Hãy coi chừng những khoản chi nhỏ; một lỗ rò nhỏ có thể làm đắm cả con tàu lớn.', a: 'Benjamin Franklin' },
+          { q: 'Sự giàu có thật sự là những gì bạn không nhìn thấy — là quyền lựa chọn cho tương lai.', a: 'Morgan Housel' },
+          { q: 'Không quan trọng bạn kiếm được bao nhiêu tiền, quan trọng là bạn giữ lại và nhân lên bao nhiêu.', a: 'Robert Kiyosaki' },
+          { q: 'Người nghèo không phải là người có quá ít, mà là người luôn khao khát nhiều hơn.', a: 'Seneca' },
+          { q: 'Lãi suất kép là kỳ quan thứ tám của thế giới; ai hiểu nó sẽ nhận được nó.', a: 'Albert Einstein' },
+          { q: 'Hãy biết rõ bạn đang sở hữu gì và vì sao bạn sở hữu nó.', a: 'Peter Lynch' },
+          { q: 'Tiền lớn không nằm ở việc mua hay bán, mà nằm ở sự kiên nhẫn chờ đợi.', a: 'Charlie Munger' },
+          { q: 'Ngân sách là cách bạn bảo tiền đi đâu thay vì tự hỏi nó đã biến mất đi đâu.', a: 'Dave Ramsey' },
+          { q: 'Hãy giữ lại ít nhất một phần mười số tiền bạn kiếm được cho chính mình.', a: 'George S. Clason' }
+        ],
+        ja: [
+          { q: '使った後に残ったお金を貯めるのではなく、貯めた後に残ったお金を使いなさい。', a: 'ウォーレン・バフェット' },
+          { q: '小さな出費に注意せよ。小さな水漏れが大きな船を沈める。', a: 'ベンジャミン・フランクリン' },
+          { q: '本当の富とは目に見えないもの、つまり将来のために残した選択肢である。', a: 'モーガン・ハウセル' },
+          { q: '大切なのはいくら稼ぐかではなく、いくら残して育てるかだ。', a: 'ロバート・キヨサキ' },
+          { q: '貧しいとは少ししか持たないことではなく、もっと欲しがり続けることである。', a: 'セネカ' },
+          { q: '複利は人類最大の発明。知っている人は稼ぎ、知らない人は支払う。', a: 'アルベルト・アインシュタイン' },
+          { q: '自分が何を持っているか、そしてなぜ持っているのかを知れ。', a: 'ピーター・リンチ' },
+          { q: '大きな利益は売買ではなく、待ち続けることから生まれる。', a: 'チャーリー・マンガー' }
+        ],
+        zh: [
+          { q: '不要存花剩下的钱，要花存剩下的钱。', a: '沃伦·巴菲特' },
+          { q: '警惕小额开支；小漏洞能沉大船。', a: '本杰明·富兰克林' },
+          { q: '真正的财富是你看不见的东西——你为未来保留的选择权。', a: '摩根·豪泽尔' },
+          { q: '重要的不是你赚多少钱，而是你能留下并增值多少钱。', a: '罗伯特·清崎' },
+          { q: '复利是世界第八大奇迹；懂它的人从中获利。', a: '阿尔伯特·爱因斯坦' },
+          { q: '大钱不是靠买和卖赚的，而是靠耐心等待赚的。', a: '查理·芒格' }
+        ],
+        ms: [
+          { q: 'Jangan simpan baki selepas berbelanja, tetapi belanjakan baki selepas menyimpan.', a: 'Warren Buffett' },
+          { q: 'Berhati-hati dengan perbelanjaan kecil; kebocoran kecil boleh menenggelamkan kapal besar.', a: 'Benjamin Franklin' },
+          { q: 'Kekayaan sebenar ialah pilihan yang anda simpan untuk masa hadapan.', a: 'Morgan Housel' },
+          { q: 'Bukan berapa banyak anda dapat, tetapi berapa banyak anda simpan dan kembangkan.', a: 'Robert Kiyosaki' },
+          { q: 'Faedah kompaun ialah keajaiban kelapan dunia.', a: 'Albert Einstein' }
+        ],
+        ar: [
+          { q: 'لا تدّخر ما يتبقى بعد الإنفاق، بل أنفق ما يتبقى بعد الادخار.', a: 'وارن بافيت' },
+          { q: 'احذر من النفقات الصغيرة؛ فثقب صغير يُغرق سفينة كبيرة.', a: 'بنجامين فرانكلين' },
+          { q: 'الثروة الحقيقية هي الخيارات التي تحتفظ بها للمستقبل.', a: 'مورغان هاوسل' },
+          { q: 'الفائدة المركبة هي أعجوبة العالم الثامنة.', a: 'ألبرت أينشتاين' },
+          { q: 'المال الكبير لا يأتي من البيع والشراء، بل من الصبر والانتظار.', a: 'تشارلي مونغر' }
+        ],
+        th: [
+          { q: 'อย่าออมเงินที่เหลือจากการใช้ แต่จงใช้เงินที่เหลือจากการออม', a: 'Warren Buffett' },
+          { q: 'ระวังรายจ่ายเล็กๆ รูรั่วเล็กๆ อาจทำให้เรือใหญ่จมได้', a: 'Benjamin Franklin' },
+          { q: 'ความมั่งคั่งที่แท้จริงคือทางเลือกที่คุณเก็บไว้เพื่ออนาคต', a: 'Morgan Housel' },
+          { q: 'ดอกเบี้ยทบต้นคือสิ่งมหัศจรรย์อันดับแปดของโลก', a: 'Albert Einstein' }
+        ],
+        tl: [
+          { q: 'Huwag ipunin ang natira pagkatapos gumastos; gastusin ang natira pagkatapos mag-ipon.', a: 'Warren Buffett' },
+          { q: 'Mag-ingat sa maliliit na gastos; ang maliit na butas ay nagpapalubog ng malaking barko.', a: 'Benjamin Franklin' },
+          { q: 'Ang tunay na yaman ay ang mga pagpipiliang iniingatan mo para sa kinabukasan.', a: 'Morgan Housel' },
+          { q: 'Ang compound interest ay ang ikawalong himala ng mundo.', a: 'Albert Einstein' }
+        ]
+      };
 
       function getTodayISO() {
         const d = new Date();
@@ -2602,6 +2864,7 @@
             lastRemindedMonth: ''
           },
           notifications: [],
+          debts: [],
           profile: { name: '', lastSavedAt: '' },
           marketCache: { updatedAt: '', usdIdr: 0, assets: [] },
           chat: [
@@ -2643,9 +2906,94 @@
       let pendingConfirmCallback = null;
       let isAiBusy = false;
 
+      const LANG_CURRENCY = {
+        id: { sym: 'Rp ', rateFromIdr: 1, dec: 0, sep: '.', decSep: ',', code: 'IDR', mktTitle: 'Saham Indonesia (IDX)', mktSub: 'Indeks IHSG & emiten pilihan Indonesia (referensi edukasi).' },
+        en: { sym: '$', rateFromIdr: 1 / 16000, dec: 2, sep: ',', decSep: '.', code: 'USD', mktTitle: 'US Stock Market (NYSE / NASDAQ)', mktSub: 'S&P 500 & top US equities (educational reference).' },
+        ja: { sym: '¥', rateFromIdr: 1 / 108, dec: 0, sep: ',', decSep: '.', code: 'JPY', mktTitle: '日本株式市場 (TSE)', mktSub: '日経平均および主要日本株（参考情報・教育目的）。' },
+        zh: { sym: 'CN¥', rateFromIdr: 1 / 2200, dec: 2, sep: ',', decSep: '.', code: 'CNY', mktTitle: '中国 / 香港股市', mktSub: '恒生指数与主要蓝筹股（参考信息）。' },
+        ms: { sym: 'RM ', rateFromIdr: 1 / 3600, dec: 2, sep: ',', decSep: '.', code: 'MYR', mktTitle: 'Bursa Malaysia', mktSub: 'FBM KLCI & saham utama Malaysia (rujukan pendidikan).' },
+        th: { sym: '฿', rateFromIdr: 1 / 460, dec: 2, sep: ',', decSep: '.', code: 'THB', mktTitle: 'ตลาดหลักทรัพย์ไทย (SET)', mktSub: 'ดัชนี SET และหุ้นเด่นของไทย (ข้อมูลอ้างอิง).' },
+        vi: { sym: '₫', rateFromIdr: 1.56, dec: 0, sep: '.', decSep: ',', code: 'VND', mktTitle: 'Chứng khoán Việt Nam (HOSE)', mktSub: 'VN-Index & cổ phiếu tiêu biểu Việt Nam (tham khảo).' },
+        tl: { sym: '₱', rateFromIdr: 1 / 280, dec: 2, sep: ',', decSep: '.', code: 'PHP', mktTitle: 'Philippine Stock Exchange (PSE)', mktSub: 'PSEi & top Philippine equities (reference only).' },
+        ar: { sym: 'SAR ', rateFromIdr: 1 / 4260, dec: 2, sep: ',', decSep: '.', code: 'SAR', mktTitle: 'السوق المالية السعودية (تداول)', mktSub: 'مؤشر تاسي وأبرز الأسهم السعودية (مرجع تعليمي).' },
+        my: { sym: '$', rateFromIdr: 1 / 16000, dec: 2, sep: ',', decSep: '.', code: 'USD', mktTitle: 'Global & US Market', mktSub: 'Global index & leading equities (reference).' },
+        lo: { sym: '$', rateFromIdr: 1 / 16000, dec: 2, sep: ',', decSep: '.', code: 'USD', mktTitle: 'Global & US Market', mktSub: 'Global index & leading equities (reference).' },
+        km: { sym: '$', rateFromIdr: 1 / 16000, dec: 2, sep: ',', decSep: '.', code: 'USD', mktTitle: 'Global & US Market', mktSub: 'Global index & leading equities (reference).' }
+      };
+
+      const REGIONAL_WATCHLISTS = {
+        en: [
+          { code:'SPX', name:'S&P 500 Index', sector:'US: INDEX', priceNum:6040.20, open:6020.0, high:6055.0, low:6005.0, prevClose:6018.5, hi52:6120.0, lo52:4950.0, chg:0.36, unit:'pts', signal:'Gradual Accumulate', signalCls:'good', reason:'Broad US large-cap benchmark (reference data).' },
+          { code:'AAPL', name:'Apple Inc.', sector:'Tech', priceNum:248.50, open:246.8, high:249.9, low:245.5, prevClose:246.9, hi52:260.0, lo52:164.0, mktCap:'$3.76T', pe:'34.2', divYield:'0.41%', qtrDiv:'$0.25', chg:0.65, unit:'$', signal:'Consider Buy', signalCls:'good', reason:'Strong ecosystem, services revenue & cash flow.' },
+          { code:'MSFT', name:'Microsoft Corp.', sector:'Cloud & AI', priceNum:436.20, open:434.0, high:438.0, low:432.5, prevClose:433.8, hi52:468.0, lo52:385.0, mktCap:'$3.24T', pe:'35.1', divYield:'0.76%', qtrDiv:'$0.83', chg:0.55, unit:'$', signal:'Consider Buy', signalCls:'good', reason:'Azure cloud & enterprise AI leadership.' },
+          { code:'NVDA', name:'NVIDIA Corp.', sector:'Semiconductors', priceNum:142.80, open:140.5, high:144.2, low:139.8, prevClose:140.1, hi52:153.0, lo52:75.6, mktCap:'$3.49T', pe:'54.0', divYield:'0.03%', qtrDiv:'$0.01', chg:1.93, unit:'$', signal:'Hold / Monitor', signalCls:'warn', reason:'High growth AI chip leader with elevated volatility.' },
+          { code:'TSLA', name:'Tesla Inc.', sector:'EV & Energy', priceNum:394.00, open:390.0, high:398.5, low:387.0, prevClose:391.2, hi52:488.0, lo52:138.8, mktCap:'$1.26T', pe:'—', divYield:'—', qtrDiv:'—', chg:0.72, unit:'$', signal:'High Risk', signalCls:'alert', reason:'High volatility stock; not ideal for core emergency savings.' }
+        ],
+        ja: [
+          { code:'N225', name:'日経平均株価', sector:'TSE: INDEX', priceNum:39450, open:39300, high:39600, low:39200, prevClose:39280, hi52:42426, lo52:31156, chg:0.43, unit:'pts', signal:'段階的積立', signalCls:'good', reason:'日本株式市場の主要ベンチマーク（参考データ）。' },
+          { code:'7203.T', name:'トヨタ自動車', sector:'自動車', priceNum:2895, open:2870, high:2910, low:2860, prevClose:2875, hi52:3891, lo52:2183, mktCap:'¥45.2T', pe:'9.8', divYield:'3.1%', qtrDiv:'—', chg:0.70, unit:'¥', signal:'買い検討', signalCls:'good', reason:'グローバル展開と安定した財務基盤。' },
+          { code:'6758.T', name:'ソニーグループ', sector:'電機・エンタメ', priceNum:3340, open:3310, high:3360, low:3300, prevClose:3315, hi52:3480, lo52:2220, mktCap:'¥20.3T', pe:'19.4', divYield:'0.6%', qtrDiv:'—', chg:0.75, unit:'¥', signal:'買い検討', signalCls:'good', reason:'ゲーム・音楽・半導体の多角収益モデル。' },
+          { code:'7974.T', name:'任天堂', sector:'ゲーム', priceNum:9120, open:9050, high:9180, low:9020, prevClose:9070, hi52:9480, lo52:6950, mktCap:'¥11.8T', pe:'28.5', divYield:'1.9%', qtrDiv:'—', chg:0.55, unit:'¥', signal:'様子見', signalCls:'warn', reason:'IP価値は強固。新作サイクルに注目。' },
+          { code:'9984.T', name:'ソフトバンクG', sector:'投資・通信', priceNum:9380, open:9420, high:9510, low:9280, prevClose:9450, hi52:12180, lo52:6350, mktCap:'¥13.7T', pe:'—', divYield:'0.5%', qtrDiv:'—', chg:-0.74, unit:'¥', signal:'高リスク', signalCls:'alert', reason:'AI投資ポートフォリオによる値動きが大きい銘柄。' }
+        ],
+        zh: [
+          { code:'HSI', name:'恒生指数', sector:'HKEX: INDEX', priceNum:20180, open:20090, high:20260, low:20010, prevClose:20060, hi52:23241, lo52:14794, chg:0.60, unit:'pts', signal:'分批布局', signalCls:'good', reason:'香港及中国核心资产重要指数（参考数据）。' },
+          { code:'0700.HK', name:'腾讯控股', sector:'互联网', priceNum:418.4, open:415.0, high:421.0, low:413.2, prevClose:415.2, hi52:482.0, lo52:260.0, chg:0.77, unit:'HK$', signal:'考虑买入', signalCls:'good', reason:'微信生态与现金流稳健。' },
+          { code:'9988.HK', name:'阿里巴巴', sector:'电商与云', priceNum:86.5, open:85.8, high:87.4, low:85.1, prevClose:85.9, hi52:118.7, lo52:64.6, chg:0.70, unit:'HK$', signal:'观望', signalCls:'warn', reason:'估值较低但需关注消费复苏。' },
+          { code:'1211.HK', name:'比亚迪', sector:'新能源汽车', priceNum:274.2, open:271.0, high:276.8, low:270.2, prevClose:271.5, hi52:320.8, lo52:167.8, chg:0.99, unit:'HK$', signal:'考虑买入', signalCls:'good', reason:'全球新能源车销量领先。' }
+        ],
+        ms: [
+          { code:'KLCI', name:'FBM KLCI', sector:'BURSA: INDEX', priceNum:1615.4, open:1610.0, high:1620.5, low:1608.2, prevClose:1611.2, hi52:1684.6, lo52:1445.0, chg:0.26, unit:'pts', signal:'Kumpul Berperingkat', signalCls:'good', reason:'Indeks utama Bursa Malaysia (rujukan).' },
+          { code:'1155.KL', name:'Maybank', sector:'Perbankan', priceNum:10.42, open:10.38, high:10.48, low:10.34, prevClose:10.36, hi52:11.00, lo52:8.90, chg:0.58, unit:'RM ', signal:'Pertimbang Beli', signalCls:'good', reason:'Bank terbesar Malaysia dengan dividen stabil.' },
+          { code:'1295.KL', name:'Public Bank', sector:'Perbankan', priceNum:4.48, open:4.45, high:4.50, low:4.44, prevClose:4.46, hi52:4.85, lo52:4.02, chg:0.45, unit:'RM ', signal:'Pertimbang Beli', signalCls:'good', reason:'Pengurusan risiko & aset sangat kukuh.' },
+          { code:'5347.KL', name:'Tenaga Nasional', sector:'Utiliti', priceNum:14.12, open:14.08, high:14.20, low:14.00, prevClose:14.06, hi52:15.20, lo52:10.20, chg:0.43, unit:'RM ', signal:'Tahan / Pantau', signalCls:'warn', reason:'Saham defensif utiliti tenaga negara.' }
+        ],
+        th: [
+          { code:'SET', name:'SET Index', sector:'SET: INDEX', priceNum:1412.5, open:1408.0, high:1418.0, low:1405.0, prevClose:1409.2, hi52:1506.0, lo52:1273.0, chg:0.23, unit:'pts', signal:'ทยอยสะสม', signalCls:'good', reason:'ดัชนีหลักตลาดหลักทรัพย์ไทย (ข้อมูลอ้างอิง).' },
+          { code:'PTT.BK', name:'PTT Public', sector:'พลังงาน', priceNum:33.25, open:33.00, high:33.50, low:32.75, prevClose:33.00, hi52:36.50, lo52:30.25, chg:0.76, unit:'฿', signal:'น่าพิจารณาซื้อ', signalCls:'good', reason:'หุ้นพลังงานขนาดใหญ่และปันผลสม่ำเสมอ.' },
+          { code:'CPALL.BK', name:'CP ALL', sector:'ค้าปลีก', priceNum:58.50, open:58.00, high:59.00, low:57.75, prevClose:58.25, hi52:67.50, lo52:51.00, chg:0.43, unit:'฿', signal:'น่าพิจารณาซื้อ', signalCls:'good', reason:'เครือข่ายร้านสะดวกซื้อแข็งแกร่ง.' }
+        ],
+        vi: [
+          { code:'VNINDEX', name:'VN-Index', sector:'HOSE: INDEX', priceNum:1275.4, open:1270.0, high:1281.0, low:1268.0, prevClose:1271.2, hi52:1306.0, lo52:1120.0, chg:0.33, unit:'pts', signal:'Tích lũy dần', signalCls:'good', reason:'Chỉ số chính của Sở Giao dịch TP.HCM (tham khảo).' },
+          { code:'VCB.VN', name:'Vietcombank', sector:'Ngân hàng', priceNum:92800, open:92500, high:93200, low:92000, prevClose:92400, hi52:97500, lo52:84000, chg:0.43, unit:'₫', signal:'Cân nhắc mua', signalCls:'good', reason:'Ngân hàng hàng đầu về chất lượng tài sản.' },
+          { code:'FPT.VN', name:'FPT Corp', sector:'Công nghệ', priceNum:148500, open:147200, high:149800, low:146800, prevClose:147500, hi52:153000, lo52:92000, chg:0.68, unit:'₫', signal:'Cân nhắc mua', signalCls:'good', reason:'Tăng trưởng mạnh mảng phần mềm & AI.' },
+          { code:'VNM.VN', name:'Vinamilk', sector:'Tiêu dùng', priceNum:64800, open:64500, high:65100, low:64300, prevClose:64600, hi52:76000, lo52:62000, chg:0.31, unit:'₫', signal:'Nắm giữ', signalCls:'warn', reason:'Cổ tức ổn định, tăng trưởng vừa phải.' }
+        ],
+        tl: [
+          { code:'PSEi', name:'PSE Composite Index', sector:'PSE: INDEX', priceNum:6610.5, open:6590.0, high:6635.0, low:6575.0, prevClose:6595.0, hi52:7604.0, lo52:6160.0, chg:0.23, unit:'pts', signal:'Accumulate', signalCls:'good', reason:'Main Philippine stock market benchmark (reference).' },
+          { code:'SM', name:'SM Investments', sector:'Conglomerate', priceNum:912.0, open:905.0, high:918.0, low:902.0, prevClose:906.0, hi52:1020.0, lo52:790.0, chg:0.66, unit:'₱', signal:'Consider Buy', signalCls:'good', reason:'Leading retail & banking group in the Philippines.' },
+          { code:'BDO', name:'BDO Unibank', sector:'Banking', priceNum:152.4, open:151.0, high:153.5, low:150.5, prevClose:151.5, hi52:165.0, lo52:128.0, chg:0.59, unit:'₱', signal:'Consider Buy', signalCls:'good', reason:'Largest Philippine bank by assets.' }
+        ],
+        ar: [
+          { code:'TASI', name:'تاسي (Tadawul All Share)', sector:'TADAWUL: INDEX', priceNum:11940.5, open:11910.0, high:11980.0, low:11890.0, prevClose:11905.0, hi52:12883.0, lo52:11318.0, chg:0.30, unit:'pts', signal:'تجميع تدريجي', signalCls:'good', reason:'المؤشر الرئيسي للسوق المالية السعودية (مرجع).' },
+          { code:'2222.SR', name:'أرامكو السعودية', sector:'طاقة', priceNum:28.15, open:28.05, high:28.30, low:27.95, prevClose:28.05, hi52:33.10, lo52:26.80, chg:0.36, unit:'SAR ', signal:'شراء تدريجي', signalCls:'good', reason:'أكبر شركة طاقة عالميًا وتوزيعات أرباح قوية.' },
+          { code:'1120.SR', name:'مصرف الراجحي', sector:'بنوك', priceNum:93.80, open:93.10, high:94.20, low:92.90, prevClose:93.20, hi52:97.50, lo52:74.50, chg:0.64, unit:'SAR ', signal:'شراء تدريجي', signalCls:'good', reason:'أكبر مصرف إسلامي من حيث الأصول والربحية.' }
+        ]
+      };
+
+      function getActiveCurrency() {
+        const lang = (state && state.uiSettings && state.uiSettings.lang) || 'id';
+        const cfg = Object.assign({}, LANG_CURRENCY[lang] || LANG_CURRENCY.id);
+        if (cfg.code === 'USD' && state && state.marketCache && state.marketCache.usdIdr > 0) {
+          cfg.rateFromIdr = 1 / state.marketCache.usdIdr;
+        }
+        return cfg;
+      }
+
+      function getActiveWatchlist() {
+        const lang = (state && state.uiSettings && state.uiSettings.lang) || 'id';
+        if (lang === 'id') return IDX_WATCHLIST;
+        return REGIONAL_WATCHLISTS[lang] || REGIONAL_WATCHLISTS.en;
+      }
+
       function formatRupiah(num) {
-        const val = Math.round(Number(num) || 0);
-        return (val < 0 ? '-' : '') + 'Rp ' + Math.abs(val).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+        const c = getActiveCurrency();
+        const raw = (Number(num) || 0) * c.rateFromIdr;
+        const abs = Math.abs(raw);
+        const fixed = abs.toFixed(c.dec);
+        const parts = fixed.split('.');
+        parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, c.sep);
+        return (raw < 0 ? '-' : '') + c.sym + (c.dec > 0 ? parts[0] + c.decSep + parts[1] : parts[0]);
       }
       function formatPercent(val) { return (Number(val) || 0).toFixed(1).replace('.', ',') + '%'; }
       function formatDateID(iso) {
@@ -3056,6 +3404,15 @@
         saveState();
         applyLanguage();
         renderOverview();
+        if (typeof renderWalletsPage === 'function') renderWalletsPage();
+        if (typeof renderMarket === 'function') renderMarket();
+        if (typeof renderMonthlyBudget === 'function') renderMonthlyBudget();
+        if (typeof renderCompoundSim === 'function') renderCompoundSim();
+        if (typeof renderEfZakat === 'function') renderEfZakat();
+        if (typeof renderDebts === 'function') renderDebts();
+        if (typeof renderAllocationPage === 'function') renderAllocationPage();
+        if (typeof renderGoalsPage === 'function') renderGoalsPage();
+        if (typeof renderHistoryPage === 'function') renderHistoryPage();
         renderLangPickers();
         showToast(getLangDict().langUpdated);
       }
@@ -3259,15 +3616,468 @@
         }
       };
 
+      const AI_CHAT_I18N = {
+        id: {
+          ph: 'Ngobrol sama Bang Domi... (atau: catat makan 45000)',
+          greet: 'Hai! Semua angka masih bersih di {zero}. Anda bisa langsung mulai mencatat pemasukan/pengeluaran pertama, atau tekan tombol Demo di halaman Ringkasan untuk melihat contoh tampilannya. Ada yang ingin dibahas soal keuangan hari ini?',
+          chips: ['Evaluasi keuanganku', 'Analisis boros', 'Dana darurat ideal', 'Saran alokasi']
+        },
+        en: {
+          ph: 'Chat with Bang Domi... (or: log lunch 15)',
+          greet: 'Hi! All balances start clean at {zero}. Log your first income or expense, or tap Demo on the Overview page to explore sample data. What would you like to talk about today?',
+          chips: ['Review my finances', 'Spot overspending', 'Ideal emergency fund', 'Budget split tips']
+        },
+        ja: {
+          ph: 'Bang Domiとチャット…（例：ランチ 1000 記録）',
+          greet: 'こんにちは！すべて {zero} からスタートしています。最初の収支を記録するか、概要画面の「Demo」でサンプルデータを確認できます。今日はどんなお金の話をしますか？',
+          chips: ['家計をチェック', '使いすぎを分析', '理想の緊急資金', '予算配分のアドバイス']
+        },
+        ms: {
+          ph: 'Sembang dengan Bang Domi... (atau: catat makan 15)',
+          greet: 'Hai! Semua baki masih bersih di {zero}. Rekod pendapatan/perbelanjaan pertama anda, atau tekan Demo di halaman Ringkasan untuk melihat contoh. Ada apa nak dibincangkan hari ini?',
+          chips: ['Nilai kewangan saya', 'Analisis boros', 'Dana kecemasan ideal', 'Cadangan agihan']
+        },
+        zh: {
+          ph: '和 Bang Domi 聊聊…（或：记录 午餐 30）',
+          greet: '你好！当前所有数据均从 {zero} 开始。你可以直接记录第一笔收支，或在概览页面点击 Demo 查看示例。今天想聊什么财务话题？',
+          chips: ['评估我的财务', '分析超支项目', '理想应急基金', '预算分配建议']
+        },
+        ar: {
+          ph: 'تحدث مع Bang Domi... (أو: سجل غداء 25)',
+          greet: 'مرحبًا! جميع الأرصدة نظيفة عند {zero}. يمكنك تسجيل أول دخل أو مصروف، أو الضغط على Demo في صفحة الملخص لعرض مثال. ما الذي تود مناقشته اليوم؟',
+          chips: ['تقييم وضعي المالي', 'تحليل المصاريف', 'صندوق الطوارئ المثالي', 'نصائح توزيع الميزانية']
+        },
+        th: { ph: 'คุยกับ Bang Domi...', greet: 'สวัสดี! ข้อมูลทั้งหมดเริ่มที่ {zero} คุณสามารถบันทึกรายการแรกหรือกด Demo เพื่อดูตัวอย่างได้ทันที', chips: ['ประเมินการเงิน', 'วิเคราะห์รายจ่าย', 'เงินฉุกเฉินที่ควรมี', 'คำแนะนำจัดสรร'] },
+        tl: { ph: 'Makipag-chat kay Bang Domi...', greet: 'Hi! Lahat ng balanse ay nasa {zero}. Magtala ng unang transaksyon o pindutin ang Demo sa Overview.', chips: ['Suriin ang pera ko', 'Hanapin ang sobrang gastos', 'Tamang emergency fund', 'Payo sa budget'] },
+        vi: { ph: 'Trò chuyện với Bang Domi...', greet: 'Xin chào! Tất cả số dư bắt đầu từ {zero}. Bạn có thể ghi giao dịch đầu tiên hoặc nhấn Demo để xem mẫu.', chips: ['Đánh giá tài chính', 'Phân tích chi tiêu', 'Quỹ khẩn cấp lý tưởng', 'Gợi ý phân bổ'] },
+        my: { ph: 'Bang Domi နှင့် စကားပြောပါ...', greet: 'မင်္ဂလာပါ! လက်ကျန်အားလုံး {zero} မှ စတင်ပါသည်။ ပထမဆုံးစာရင်းသွင်းပါ သို့မဟုတ် Demo ကိုနှိပ်ပါ။', chips: ['ငွေကြေးစစ်ဆေးမည်', 'အသုံးစရိတ်ခွဲခြမ်း', 'အရေးပေါ်ရန်ပုံငွေ', 'ဘတ်ဂျက်အကြံ'] },
+        lo: { ph: 'ສົນທະນາກັບ Bang Domi...', greet: 'ສະບາຍດີ! ຍອດເງິນທັງໝົດເລີ່ມຈາກ {zero}. ບັນທຶກລາຍການທຳອິດ ຫຼື ກົດ Demo ເພື່ອເບິ່ງຕົວຢ່າງ.', chips: ['ປະເມີນການເງິນ', 'ວິເຄາະລາຍຈ່າຍ', 'ເງິນສຸກເສີນ', 'ແນະນຳງົບປະມານ'] },
+        km: { ph: 'ជជែកជាមួយ Bang Domi...', greet: 'សួស្តី! សមតុល្យទាំងអស់ចាប់ផ្តើមពី {zero}។ កត់ត្រាប្រតិបត្តិការដំបូង ឬចុច Demo។', chips: ['ពិនិត្យហិរញ្ញវត្ថុ', 'វិភាគការចំណាយ', 'មូលនិធិបន្ទាន់', 'គន្លឹះថវិកា'] }
+      };
+
+      const HEALTH_I18N = {
+        id: { title: 'Skor Kesehatan Finansial', sub: 'Dihitung langsung dari data Anda', need: 'Perlu Perhatian', fair: 'Cukup Baik', good: 'Sehat', great: 'Sangat Sehat', savHi: 'Rasio Tabungan Prima', savMid: 'Rasio Tabungan Cukup', savLo: 'Rasio Tabungan Rendah', efOk: 'Dana Darurat Aman', efLow: 'Dana Darurat', efMo: 'bln', efIdeal: 'ideal', lifeHi: 'Gaya Hidup Tinggi', lifeOk: 'Gaya Hidup Terkendali' },
+        en: { title: 'Financial Health Score', sub: 'Calculated live from your data', need: 'Needs Attention', fair: 'Fair', good: 'Healthy', great: 'Very Healthy', savHi: 'Strong Saving Rate', savMid: 'Moderate Saving Rate', savLo: 'Low Saving Rate', efOk: 'Emergency Fund Safe', efLow: 'Emergency Fund', efMo: 'mo', efIdeal: 'ideal', lifeHi: 'High Lifestyle Spend', lifeOk: 'Lifestyle Controlled' },
+        ja: { title: '家計健康スコア', sub: 'データからリアルタイム算出', need: '要注意', fair: 'まずまず', good: '健全', great: 'とても健全', savHi: '高水準の貯蓄率', savMid: '標準的な貯蓄率', savLo: '貯蓄率が低め', efOk: '緊急資金は安心', efLow: '緊急資金', efMo: 'か月', efIdeal: '理想', lifeHi: '生活費・娯楽が高め', lifeOk: '支出バランス良好' },
+        ms: { title: 'Skor Kesihatan Kewangan', sub: 'Dikira secara langsung dari data anda', need: 'Perlu Perhatian', fair: 'Sederhana', good: 'Sihat', great: 'Sangat Sihat', savHi: 'Kadar Simpanan Tinggi', savMid: 'Kadar Simpanan Cukup', savLo: 'Kadar Simpanan Rendah', efOk: 'Dana Kecemasan Selamat', efLow: 'Dana Kecemasan', efMo: 'bln', efIdeal: 'ideal', lifeHi: 'Gaya Hidup Tinggi', lifeOk: 'Gaya Hidup Terkawal' },
+        zh: { title: '财务健康评分', sub: '根据您的实时数据计算', need: '需要关注', fair: '尚可', good: '健康', great: '非常健康', savHi: '储蓄率优秀', savMid: '储蓄率适中', savLo: '储蓄率偏低', efOk: '应急基金充足', efLow: '应急基金', efMo: '个月', efIdeal: '理想', lifeHi: '生活消费偏高', lifeOk: '消费控制良好' },
+        ar: { title: 'مؤشر الصحة المالية', sub: 'محسوب مباشرة من بياناتك', need: 'يحتاج انتباه', fair: 'مقبول', good: 'جيد', great: 'ممتاز', savHi: 'معدل ادخار ممتاز', savMid: 'معدل ادخار متوسط', savLo: 'معدل ادخار منخفض', efOk: 'صندوق الطوارئ آمن', efLow: 'صندوق الطوارئ', efMo: 'شهر', efIdeal: 'المثالي', lifeHi: 'إنفاق نمط الحياة مرتفع', lifeOk: 'الإنفاق منضبط' },
+        th: { title: 'คะแนนสุขภาพการเงิน', sub: 'คำนวณสดจากข้อมูลของคุณ', need: 'ต้องดูแล', fair: 'พอใช้', good: 'ดี', great: 'ดีมาก', savHi: 'อัตราออมดีเยี่ยม', savMid: 'อัตราออมปานกลาง', savLo: 'อัตราออมต่ำ', efOk: 'เงินฉุกเฉินปลอดภัย', efLow: 'เงินฉุกเฉิน', efMo: 'เดือน', efIdeal: 'ที่เหมาะสม', lifeHi: 'ค่าใช้จ่ายไลฟ์สไตล์สูง', lifeOk: 'ควบคุมรายจ่ายได้ดี' },
+        tl: { title: 'Iskor ng Kalusugang Pinansyal', sub: 'Kalkulado nang live mula sa data mo', need: 'Kailangan ng Pansin', fair: 'Katamtaman', good: 'Malusog', great: 'Napakalusog', savHi: 'Mataas ang Ipon', savMid: 'Katamtaman ang Ipon', savLo: 'Mababa ang Ipon', efOk: 'Ligtas ang Emergency Fund', efLow: 'Emergency Fund', efMo: 'buwan', efIdeal: 'ideal', lifeHi: 'Mataas ang Lifestyle Spend', lifeOk: 'Kontrolado ang Gastos' },
+        vi: { title: 'Điểm sức khỏe tài chính', sub: 'Tính trực tiếp từ dữ liệu của bạn', need: 'Cần chú ý', fair: 'Khá ổn', good: 'Lành mạnh', great: 'Rất tốt', savHi: 'Tỷ lệ tiết kiệm cao', savMid: 'Tỷ lệ tiết kiệm ổn', savLo: 'Tỷ lệ tiết kiệm thấp', efOk: 'Quỹ khẩn cấp an toàn', efLow: 'Quỹ khẩn cấp', efMo: 'tháng', efIdeal: 'lý tưởng', lifeHi: 'Chi tiêu lối sống cao', lifeOk: 'Chi tiêu kiểm soát tốt' }
+      };
+
+      const CHART_MODAL_I18N = {
+        id: { hint: 'Sentuh atau geser grafik untuk melihat harga & waktu detail', sig: 'Sinyal Edukasi:', live: 'Harga saat ini LIVE tersinkronisasi.', cache: 'Harga referensi/cache terakhir.', sim: 'tren simulasi' },
+        en: { hint: 'Touch or drag chart for detailed price & time', sig: 'Educational Signal:', live: 'Current price synced LIVE.', cache: 'Last cached reference price.', sim: 'simulated trend' },
+        ja: { hint: 'グラフをタップ・ドラッグして価格と時間を確認', sig: '参考シグナル：', live: '現在価格はライブ同期済み。', cache: '最新のキャッシュ参照価格。', sim: 'シミュレーション推移' },
+        ms: { hint: 'Sentuh atau seret graf untuk melihat harga & masa', sig: 'Isyarat Pendidikan:', live: 'Harga semasa disegerak LIVE.', cache: 'Harga rujukan/cache terakhir.', sim: 'trend simulasi' },
+        zh: { hint: '点击或拖动图表查看详细价格与时间', sig: '参考信号：', live: '当前价格已实时同步。', cache: '最近缓存参考价。', sim: '模拟趋势' },
+        ar: { hint: 'المس أو اسحب الرسم البياني لعرض السعر والوقت', sig: 'إشارة تعليمية:', live: 'السعر الحالي متزامن مباشرة.', cache: 'آخر سعر مرجعي محفوظ.', sim: 'اتجاه محاكى' },
+        th: { hint: 'แตะหรือลากกราฟเพื่อดูราคาและเวลา', sig: 'สัญญาณอ้างอิง:', live: 'ราคาปัจจุบันซิงค์สดแล้ว', cache: 'ราคาอ้างอิงล่าสุดที่บันทึกไว้', sim: 'แนวโน้มจำลอง' },
+        tl: { hint: 'I-tap o i-drag ang chart para sa detalye ng presyo at oras', sig: 'Signal Pang-edukasyon:', live: 'Naka-sync nang LIVE ang presyo.', cache: 'Huling naka-cache na presyo.', sim: 'simulated na trend' },
+        vi: { hint: 'Chạm hoặc kéo biểu đồ để xem giá & thời gian chi tiết', sig: 'Tín hiệu tham khảo:', live: 'Giá hiện tại đã đồng bộ TRỰC TIẾP.', cache: 'Giá tham khảo lưu gần nhất.', sim: 'xu hướng mô phỏng' }
+      };
+
+      function getAppLang() {
+        return (state && state.uiSettings && state.uiSettings.lang) || 'id';
+      }
+
+      const AI_QUICK_CHIPS_I18N = {
+        id: [
+          ['Evaluasi keuanganku', 'Evaluasi kondisi keuanganku saat ini dong, santai aja bahasnya.'],
+          ['Analisis boros', 'Pengeluaran terbesarku di kategori apa ya?'],
+          ['Dana darurat ideal', 'Berapa dana darurat ideal buatku?'],
+          ['Saran alokasi', 'Kasih rekomendasi alokasi gaji terbaik yang enak dijalanin dong.'],
+          ['Cek saldo & dompet', 'Berapa total saldo dan rincian dompetku sekarang?'],
+          ['Progres target', 'Bagaimana progres target tabunganku saat ini?'],
+          ['Utang & piutang', 'Cek catatan utang dan piutangku saat ini.'],
+          ['Tips hemat cepat', 'Kasih 3 tips hemat praktis yang bisa langsung aku coba.']
+        ],
+        en: [
+          ['Review finances', 'Review my current financial condition casually.'],
+          ['Top expenses', 'What are my biggest spending categories?'],
+          ['Emergency fund', 'What is my ideal emergency fund?'],
+          ['Budget split', 'Give me a practical monthly budget allocation tip.'],
+          ['Wallets & balance', 'What is my total balance and wallet breakdown?'],
+          ['Savings goals', 'How are my savings goals progressing?'],
+          ['Debts & loans', 'Check my current debts and receivables summary.'],
+          ['Quick saving tips', 'Give me 3 practical money-saving tips I can try today.']
+        ],
+        tl: [
+          ['Suriin ang pera', 'Suriin ang kasalukuyang kalagayan ng pera ko nang kaswal.'],
+          ['Pinakamalaking gastos', 'Aling kategorya ang may pinakamalaking gastos ko?'],
+          ['Emergency fund', 'Magkano ang tamang emergency fund para sa akin?'],
+          ['Payo sa budget', 'Bigyan ako ng praktikal na payo sa pag-aalok ng sahod.'],
+          ['Balanse at pitaka', 'Magkano ang kabuuang balanse at detalye ng mga pitaka ko?'],
+          ['Target na ipon', 'Kumusta ang progreso ng mga target na ipon ko?'],
+          ['Utang at pautang', 'I-check ang buod ng utang at pautang ko ngayon.'],
+          ['Tips sa pagtitipid', 'Bigyan ako ng 3 praktikal na tips sa pagtitipid.']
+        ],
+        ja: [
+          ['家計をチェック', '現在の家計状況をわかりやすく評価してください。'],
+          ['支出トップ分析', '一番大きい支出カテゴリは何ですか？'],
+          ['理想の緊急資金', '私にとって理想的な緊急資金はいくらですか？'],
+          ['予算配分のコツ', '実行しやすいおすすめの予算配分を教えてください。'],
+          ['残高・口座一覧', '現在の総残高と各口座の内訳を教えてください。'],
+          ['貯蓄目標の進捗', '貯蓄目標の進捗状況はどうですか？'],
+          ['借入・貸付メモ', '現在の借入・貸付の合計を確認してください。'],
+          ['すぐできる節約術', '今日から試せる実践的な節約のコツを3つ教えて。']
+        ],
+        ms: [
+          ['Nilai kewangan', 'Semak keadaan kewangan semasa saya secara santai.'],
+          ['Perbelanjaan terbesar', 'Apakah kategori perbelanjaan terbesar saya?'],
+          ['Dana kecemasan', 'Berapakah dana kecemasan ideal saya?'],
+          ['Cadangan agihan', 'Berikan cadangan agihan bajet bulanan yang praktikal.'],
+          ['Baki & dompet', 'Berapakah jumlah baki dan pecahan dompet saya sekarang?'],
+          ['Sasaran simpanan', 'Bagaimana kemajuan sasaran simpanan saya?'],
+          ['Hutang & piutang', 'Semak ringkasan hutang dan piutang saya sekarang.'],
+          ['Tip jimat pantas', 'Berikan 3 tip berjimat praktikal yang mudah diamalkan.']
+        ],
+        zh: [
+          ['评估财务状况', '请轻松评估一下我当前的财务状况。'],
+          ['最大支出分析', '我目前最大的支出类别是什么？'],
+          ['理想应急基金', '我理想中的应急基金应该是多少？'],
+          ['预算分配建议', '给我一个实用好执行的月度预算分配建议。'],
+          ['余额与钱包', '我现在各钱包的总余额和明细是多少？'],
+          ['储蓄目标进度', '我目前的储蓄目标进度如何？'],
+          ['借贷汇总', '查看我当前的借款和应收款汇总。'],
+          ['省钱小技巧', '给我3个今天就能用的实用省钱技巧。']
+        ],
+        ar: [
+          ['تقييم وضعي المالي', 'قيّم وضعي المالي الحالي بأسلوب بسيط.'],
+          ['أكبر المصاريف', 'ما هي أكبر فئات الإنفاق لدي؟'],
+          ['صندوق الطوارئ', 'ما هو المبلغ المثالي لصندوق الطوارئ؟'],
+          ['توزيع الميزانية', 'أعطني نصيحة عملية لتوزيع الميزانية الشهرية.'],
+          ['الرصيد والمحافظ', 'ما هو إجمالي رصيدي وتفاصيل المحافظ الآن؟'],
+          ['تقدم الأهداف', 'كيف يسير تقدم أهداف الادخار الخاصة بي؟'],
+          ['الديون والمستحقات', 'اعرض ملخص الديون والمستحقات الحالية.'],
+          ['نصائح توفير سريعة', 'أعطني 3 نصائح عملية للتوفير اليوم.']
+        ],
+        th: [
+          ['ประเมินการเงิน', 'ช่วยประเมินสถานะการเงินตอนนี้แบบเข้าใจง่าย'],
+          ['รายจ่ายสูงสุด', 'หมวดหมู่รายจ่ายที่มากที่สุดของฉันคืออะไร'],
+          ['เงินฉุกเฉิน', 'เงินฉุกเฉินที่เหมาะสมสำหรับฉันคือเท่าไร'],
+          ['จัดสรรงบประมาณ', 'แนะนำการแบ่งงบประมาณรายเดือนที่ทำได้จริง'],
+          ['ยอดเงินและกระเป๋า', 'สรุปยอดรวมและรายละเอียดกระเป๋าเงินทั้งหมด'],
+          ['เป้าหมายการออม', 'ความคืบหน้าเป้าหมายการออมตอนนี้เป็นอย่างไร'],
+          ['หนี้สินและลูกหนี้', 'ตรวจสอบสรุปหนี้สินและเงินให้ยืมตอนนี้'],
+          ['เคล็ดลับประหยัด', 'ขอ 3 เคล็ดลับประหยัดเงินที่ใช้ได้ทันที']
+        ],
+        vi: [
+          ['Đánh giá tài chính', 'Đánh giá tình hình tài chính hiện tại của tôi một cách thoải mái.'],
+          ['Chi tiêu lớn nhất', 'Danh mục chi tiêu lớn nhất của tôi là gì?'],
+          ['Quỹ khẩn cấp', 'Quỹ khẩn cấp lý tưởng của tôi là bao nhiêu?'],
+          ['Gợi ý phân bổ', 'Cho tôi gợi ý phân bổ ngân sách tháng dễ thực hiện.'],
+          ['Số dư & ví tiền', 'Tổng số dư và chi tiết các ví hiện tại của tôi là bao nhiêu?'],
+          ['Tiến độ mục tiêu', 'Tiến độ các mục tiêu tiết kiệm hiện tại thế nào?'],
+          ['Khoản nợ & cho vay', 'Kiểm tra tóm tắt nợ và khoản cho vay hiện tại.'],
+          ['Mẹo tiết kiệm nhanh', 'Cho tôi 3 mẹo tiết kiệm thực tế áp dụng được ngay.']
+        ]
+      };
+
+      const LOCAL_AI_MSG = {
+        id: { local: 'Mode Lokal', offline: 'Mode Offline', auto: 'Aksi Otomatis', topTitle: '3 pos pengeluaran terbesar:', noData: 'Belum ada data transaksi.', ef: (i, s, m) => `Dana Darurat ideal (6x beban hidup): ${i}.\nTerkumpul: ${s} (±${m} bln).`, alloc: (inc, lines) => `Alokasi ideal dari ${inc}:\n${lines}\n\nTips: aturan populer 50/30/20 (Kebutuhan / Keinginan / Tabungan & Investasi).`, wallets: (tot, lines) => `Total saldo di semua dompet: ${tot}\n${lines}`, goals: (lines) => lines ? `Progres target tabunganmu:\n${lines}` : 'Belum ada target tabungan. Tambah target baru di menu Target Tabungan.', debts: (p, u, c) => `Catatan Utang & Piutang (${c} item):\n• Piutang (uangmu di orang lain): ${p}\n• Utang (kewajibanmu): ${u}`, tips: '3 tips hemat praktis hari ini:\n1. Catat setiap pengeluaran kecil saat terjadi.\n2. Pisahkan tabungan di awal gajian, bukan menunggu sisa.\n3. Beri jeda 24 jam sebelum beli barang non-kebutuhan.', overview: (net, sr, sc) => `Saat ini kondisi keuanganmu mencatat saldo bersih ${net} dengan rasio tabungan ${sr} (skor kesehatan ${sc}/100).\n\nBang Domi siap bantu cek saldo, alokasi gaji, target, utang, atau catat transaksi cepat seperti "catat makan 45000" kapan aja.`, mediaNote: 'Foto/videomu sudah masuk! Saat ini Bang Domi berjalan dalam mode lokal/offline.', netOn: 'Kembali online. Menyinkronkan data pasar...', netOff: 'Mode Offline aktif. Data tetap tersimpan aman di perangkat.' },
+        en: { local: 'Local Mode', offline: 'Offline Mode', auto: 'Auto Action', topTitle: 'Top 3 spending categories:', noData: 'No transaction data yet.', ef: (i, s, m) => `Ideal Emergency Fund (6x monthly expenses): ${i}.\nSaved so far: ${s} (±${m} mo).`, alloc: (inc, lines) => `Suggested budget split from ${inc}:\n${lines}\n\nTip: Try the 50/30/20 rule (Needs / Wants / Savings & Investing).`, wallets: (tot, lines) => `Total balance across all wallets: ${tot}\n${lines}`, goals: (lines) => lines ? `Your savings goals progress:\n${lines}` : 'No savings goals yet. Add your first goal in the Goals tab.', debts: (p, u, c) => `Debts & Receivables (${c} items):\n• Receivables (owed to you): ${p}\n• Debts (you owe): ${u}`, tips: '3 practical saving tips for today:\n1. Log every small purchase right away.\n2. Set aside savings on payday instead of waiting for leftovers.\n3. Use a 24-hour cooling-off rule for non-essential buys.', overview: (net, sr, sc) => `Your current net balance is ${net} with a saving rate of ${sr} (health score ${sc}/100).\n\nI can check your wallets, budget split, goals, debts, or tips—just tap any shortcut below!`, mediaNote: 'Attachment received! Bang Domi is currently running in local/offline mode.', netOn: 'Back online. Syncing live market data...', netOff: 'Offline mode active. Your data stays safe locally.' },
+        tl: { local: 'Lokal na Mode', offline: 'Offline Mode', auto: 'Awtomatikong Aksyon', topTitle: '3 pinakamalaking kategorya ng gastos:', noData: 'Wala pang datos ng transaksyon.', ef: (i, s, m) => `Ideal na Emergency Fund (6x gastos bawat buwan): ${i}.\nNaipon: ${s} (±${m} buwan).`, alloc: (inc, lines) => `Inirerekomendang hatian ng budget mula sa ${inc}:\n${lines}\n\nTip: Subukan ang 50/30/20 rule (Pangangailangan / Kagustuhan / Ipon).`, wallets: (tot, lines) => `Kabuuang balanse sa lahat ng pitaka: ${tot}\n${lines}`, goals: (lines) => lines ? `Progreso ng mga target na ipon:\n${lines}` : 'Wala pang target na ipon. Magdagdag sa tab ng Target na Ipon.', debts: (p, u, c) => `Buod ng Utang at Pautang (${c} item):\n• Pautang (pera mo sa iba): ${p}\n• Utang (dapat mong bayaran): ${u}`, tips: '3 praktikal na tips sa pagtitipid:\n1. Itala agad kahit maliit na gastos.\n2. Magtabi ng ipon pagka-sahod, huwag hintayin ang matitira.\n3. Maghintay ng 24 oras bago bumili ng hindi kailangan.', overview: (net, sr, sc) => `Ang kasalukuyang balanse mo ay ${net} at saving rate na ${sr} (health score ${sc}/100).\n\nHanda akong tumulong sa balanse, budget, ipon, utang, o tips—pindutin lang ang mga shortcut sa ibaba!`, mediaNote: 'Natanggap na ang file! Kasalukuyang nasa lokal/offline mode si Bang Domi.', netOn: 'Online na ulit. Nag-a-update ng merkado...', netOff: 'Aktibo ang Offline Mode. Ligtas na nakasave ang data sa device.' },
+        ja: { local: 'ローカルモード', offline: 'オフラインモード', auto: '自動アクション', topTitle: '支出トップ3カテゴリ：', noData: '取引データはまだありません。', ef: (i, s, m) => `理想の緊急資金（生活費6か月分）：${i}\n現在の積立：${s}（約${m}か月分）`, alloc: (inc, lines) => `${inc} のおすすめ予算配分：\n${lines}\n\nヒント：50/30/20ルール（必須・娯楽・貯蓄）を目安に調整できます。`, wallets: (tot, lines) => `全口座の合計残高：${tot}\n${lines}`, goals: (lines) => lines ? `貯蓄目標の進捗：\n${lines}` : '貯蓄目標はまだありません。目標タブから追加できます。', debts: (p, u, c) => `借入・貸付サマリー（${c}件）：\n・貸付（受け取る予定）：${p}\n・借入（支払う予定）：${u}`, tips: '今日からできる節約のコツ3つ：\n1. 小さな出費もその場で記録する。\n2. 余りではなく、給料日に先に貯蓄へ移す。\n3. 必需品以外は24時間置いてから買う。', overview: (net, sr, sc) => `現在の純残高は ${net}、貯蓄率は ${sr}（健康スコア ${sc}/100）です。\n\n口座残高、予算配分、目標、借入メモの確認は下のショートカットからいつでもどうぞ！`, mediaNote: '添付を受け取りました！現在ローカル／オフラインモードで動作中です。', netOn: 'オンラインに復帰しました。市場データを更新中…', netOff: 'オフラインモードに切り替わりました。データは端末に安全に保存されています。' },
+        ms: { local: 'Mod Tempatan', offline: 'Mod Luar Talian', auto: 'Tindakan Auto', topTitle: '3 kategori perbelanjaan terbesar:', noData: 'Belum ada data transaksi.', ef: (i, s, m) => `Dana Kecemasan ideal (6x perbelanjaan): ${i}.\nTerkumpul: ${s} (±${m} bln).`, alloc: (inc, lines) => `Cadangan agihan bajet daripada ${inc}:\n${lines}\n\nTip: Cuba peraturan 50/30/20.`, wallets: (tot, lines) => `Jumlah baki semua dompet: ${tot}\n${lines}`, goals: (lines) => lines ? `Kemajuan sasaran simpanan:\n${lines}` : 'Belum ada sasaran simpanan.', debts: (p, u, c) => `Ringkasan Hutang & Piutang (${c} item):\n• Piutang: ${p}\n• Hutang: ${u}`, tips: '3 tip jimat pantas:\n1. Rekod setiap belanja kecil.\n2. Simpan dahulu bila dapat gaji.\n3. Tunggu 24 jam sebelum beli kehendak.', overview: (net, sr, sc) => `Baki bersih semasa ialah ${net} dengan kadar simpanan ${sr} (skor ${sc}/100).\n\nPilih mana-mana pintasan di bawah untuk semakan pantas!`, mediaNote: 'Fail diterima! Bang Domi kini dalam mod tempatan/luar talian.', netOn: 'Kembali dalam talian. Mengemas kini pasaran...', netOff: 'Mod Luar Talian aktif. Data selamat disimpan setempat.' },
+        zh: { local: '本地模式', offline: '离线模式', auto: '自动操作', topTitle: '前3大支出类别：', noData: '暂无交易数据。', ef: (i, s, m) => `理想应急基金（6个月支出）：${i}\n已储备：${s}（约${m}个月）`, alloc: (inc, lines) => `基于 ${inc} 的预算分配建议：\n${lines}\n\n提示：可参考经典的 50/30/20 法则。`, wallets: (tot, lines) => `所有钱包总余额：${tot}\n${lines}`, goals: (lines) => lines ? `储蓄目标进度：\n${lines}` : '暂无储蓄目标，可在目标页面添加。', debts: (p, u, c) => `借贷汇总（${c}条）：\n• 应收：${p}\n• 应付：${u}`, tips: '3个实用省钱技巧：\n1. 随手记录每笔小开销。\n2. 发薪先存钱，再安排消费。\n3. 非必需品购买前冷静24小时。', overview: (net, sr, sc) => `当前净余额 ${net}，储蓄率 ${sr}（健康评分 ${sc}/100）。\n\n可直接点击下方快捷按钮查看明细或获取建议！`, mediaNote: '已收到附件！当前为本地/离线模式。', netOn: '已恢复在线，正在同步市场数据…', netOff: '已进入离线模式，数据安全保存在本地。' },
+        vi: { local: 'Chế độ cục bộ', offline: 'Chế độ ngoại tuyến', auto: 'Thao tác tự động', topTitle: '3 danh mục chi tiêu lớn nhất:', noData: 'Chưa có dữ liệu giao dịch.', ef: (i, s, m) => `Quỹ khẩn cấp lý tưởng (6x chi tiêu): ${i}.\nĐã tích lũy: ${s} (±${m} tháng).`, alloc: (inc, lines) => `Gợi ý phân bổ từ ${inc}:\n${lines}\n\nMẹo: Áp dụng quy tắc 50/30/20.`, wallets: (tot, lines) => `Tổng số dư các ví: ${tot}\n${lines}`, goals: (lines) => lines ? `Tiến độ mục tiêu tiết kiệm:\n${lines}` : 'Chưa có mục tiêu tiết kiệm.', debts: (p, u, c) => `Tóm tắt nợ & cho vay (${c} mục):\n• Cho vay: ${p}\n• Khoản nợ: ${u}`, tips: '3 mẹo tiết kiệm nhanh:\n1. Ghi chép mọi khoản chi nhỏ ngay khi phát sinh.\n2. Trích tiết kiệm ngay khi nhận lương.\n3. Đợi 24 giờ trước khi mua đồ không thiết yếu.', overview: (net, sr, sc) => `Số dư ròng hiện tại là ${net}, tỷ lệ tiết kiệm ${sr} (điểm ${sc}/100).\n\nChọn nhanh các nút bên dưới để xem chi tiết!`, mediaNote: 'Đã nhận tệp đính kèm! Hiện đang ở chế độ cục bộ/ngoại tuyến.', netOn: 'Đã trực tuyến trở lại. Đang cập nhật thị trường...', netOff: 'Đã chuyển sang ngoại tuyến. Dữ liệu vẫn an toàn trên thiết bị.' },
+        ar: { local: 'الوضع المحلي', offline: 'وضع عدم الاتصال', auto: 'إجراء تلقائي', topTitle: 'أكبر 3 فئات إنفاق:', noData: 'لا توجد معاملات بعد.', ef: (i, s, m) => `صندوق الطوارئ المثالي (6× المصروفات): ${i}\nالمدخر: ${s} (±${m} شهر)`, alloc: (inc, lines) => `توزيع الميزانية المقترح من ${inc}:\n${lines}`, wallets: (tot, lines) => `إجمالي الرصيد في كل المحافظ: ${tot}\n${lines}`, goals: (lines) => lines ? `تقدم أهداف الادخار:\n${lines}` : 'لا توجد أهداف ادخار بعد.', debts: (p, u, c) => `ملخص الديون والمستحقات (${c}):\n• مستحق لك: ${p}\n• عليك: ${u}`, tips: '3 نصائح عملية للتوفير:\n1. سجّل كل مصروف صغير فورًا.\n2. ادّخر أولًا عند استلام الدخل.\n3. انتظر 24 ساعة قبل المشتريات غير الضرورية.', overview: (net, sr, sc) => `رصيدك الصافي الحالي ${net} ومعدل الادخار ${sr} (المؤشر ${sc}/100).\n\nاضغط على أي اختصار بالأسفل للمتابعة!`, mediaNote: 'تم استلام المرفق! التطبيق يعمل حاليًا في الوضع المحلي.', netOn: 'عاد الاتصال بالإنترنت. جارٍ تحديث الأسواق...', netOff: 'تم تفعيل وضع عدم الاتصال. بياناتك محفوظة محليًا.' },
+        th: { local: 'โหมดในเครื่อง', offline: 'โหมดออฟไลน์', auto: 'ทำงานอัตโนมัติ', topTitle: '3 หมวดหมู่รายจ่ายสูงสุด:', noData: 'ยังไม่มีข้อมูลรายการ', ef: (i, s, m) => `เงินฉุกเฉินที่เหมาะสม (6 เท่าของรายจ่าย): ${i}\nสะสมแล้ว: ${s} (±${m} เดือน)`, alloc: (inc, lines) => `แนะนำแบ่งงบจาก ${inc}:\n${lines}`, wallets: (tot, lines) => `ยอดรวมทุกกระเป๋า: ${tot}\n${lines}`, goals: (lines) => lines ? `ความคืบหน้าเป้าหมาย:\n${lines}` : 'ยังไม่มีเป้าหมายการออม', debts: (p, u, c) => `สรุปหนี้สินและลูกหนี้ (${c} รายการ):\n• ลูกหนี้: ${p}\n• หนี้สิน: ${u}`, tips: '3 เคล็ดลับประหยัด:\n1. จดทุกรายจ่ายเล็กน้อยทันที\n2. ออมก่อนใช้เมื่อได้เงินเดือน\n3. รอ 24 ชม. ก่อนซื้อของที่ไม่จำเป็น', overview: (net, sr, sc) => `ยอดสุทธิตอนนี้ ${net} อัตราการออม ${sr} (คะแนน ${sc}/100)\n\nเลือกปุ่มลัดด้านล่างเพื่อดูรายละเอียดได้เลย!`, mediaNote: 'ได้รับไฟล์แล้ว! ขณะนี้ทำงานในโหมดในเครื่อง/ออฟไลน์', netOn: 'กลับมาออนไลน์แล้ว กำลังอัปเดตข้อมูลตลาด...', netOff: 'เข้าสู่โหมดออฟไลน์แล้ว ข้อมูลปลอดภัยในเครื่อง' }
+      };
+
+      function renderAiQuickChips(code) {
+        const lang = code || getAppLang();
+        const box = document.getElementById('aiQuickChips');
+        if (!box) return;
+        const list = AI_QUICK_CHIPS_I18N[lang] || AI_QUICK_CHIPS_I18N.en;
+        box.innerHTML = list.map(([label, prompt]) =>
+          `<button type="button" class="chip-btn" data-prompt="${escapeHtml(prompt)}">${escapeHtml(label)}</button>`
+        ).join('');
+      }
+
+      function getAiGreetingText(code) {
+        const d = AI_CHAT_I18N[code || (state && state.uiSettings && state.uiSettings.lang) || 'id'] || AI_CHAT_I18N.en;
+        return d.greet.replace('{zero}', formatRupiah(0));
+      }
+
+      const EXTRA_MISSING_JA = {
+        'Total Kekayaan Tercatat di Seluruh Akun': '総資産（全口座合計）',
+        'Gabungan saldo awal akun + arus kas transaksi per akun': '各口座の初期残高と取引キャッシュフローの合計',
+        'Transfer Antar Dompet': '口座間振替',
+        'Tambah Akun Baru': '新規口座を追加',
+        'Catatan Utang & Piutang': '借入・貸付メモ',
+        'Pantau siapa yang berutang ke kamu atau kewajiban yang perlu dibayar': '貸しているお金と支払うべき借金を管理',
+        'Notifikasi otomatis saat waktunya menabung atau saat tabungan dipakai': '貯蓄タイミングや引き出し時の自動アラート',
+        'Hubungkan Bang Domi ke ChatGPT, Gemini, Claude, Groq, DeepSeek, atau OpenRouter': 'ChatGPT・Gemini・Claude・Groq・DeepSeek・OpenRouterに接続',
+        'Aktifkan pengingat bulanan waktunya menabung': '毎月の貯蓄リマインダーを有効にする',
+        'Tanggal Pengingat (1–28)': 'リマインダー日 (1〜28)',
+        'Target Setor Bulanan (Rp)': '毎月の貯蓄目標 (Rp)',
+        'Beri peringatan keras saat Dana Darurat / Investasi ditarik atau dipakai': '緊急資金・投資を引き出す際に強い警告を表示',
+        'Provider AI': 'AIプロバイダー',
+        'Model AI': 'AIモデル',
+        'Sertakan konteks keuangan live agar AI bisa memberi saran personal': 'ライブ財務コンテキストを含めて個別アドバイスを受ける',
+        'Mode Lokal': 'ローカルモード',
+        'Atur bahasa aplikasi dan efek kaca ringan bergaya iOS 27': 'アプリ言語とiOS 27風ライトガラス効果を設定',
+        'Seluruh data disimpan offline di peramban (localStorage)': 'すべてのデータはブラウザ内にオフライン保存されます',
+        'Kalkulator Dana Darurat & Zakat Maal': '緊急資金・ザカート計算機',
+        'Hitung target dana darurat ideal & estimasi zakat maal 2,5% (offline)': '理想の緊急資金とザカート2.5%をオフラインで計算'
+      };
+      const EXTRA_MISSING_EN = {
+        'Transfer Antar Dompet': 'Transfer Between Wallets',
+        'Tambah Akun Baru': 'Add New Account',
+        'Catatan Utang & Piutang': 'Debts & Receivables',
+        'Pantau siapa yang berutang ke kamu atau kewajiban yang perlu dibayar': 'Track money owed to you and obligations you need to pay',
+        'Aktifkan pengingat bulanan waktunya menabung': 'Enable monthly savings reminder',
+        'Tanggal Pengingat (1–28)': 'Reminder Day (1–28)',
+        'Target Setor Bulanan (Rp)': 'Monthly Savings Target (Rp)',
+        'Beri peringatan keras saat Dana Darurat / Investasi ditarik atau dipakai': 'Show a strong warning when Emergency Fund / Investments are withdrawn',
+        'Provider AI': 'AI Provider',
+        'Model AI': 'AI Model',
+        'Sertakan konteks keuangan live agar AI bisa memberi saran personal': 'Include live finance context for personalized AI advice',
+        'Kalkulator Dana Darurat & Zakat Maal': 'Emergency Fund & Zakat Calculator',
+        'Hitung target dana darurat ideal & estimasi zakat maal 2,5% (offline)': 'Calculate ideal emergency fund & 2.5% zakat maal offline'
+      };
+      const EXTRA_MISSING_MS = {
+        'Total Kekayaan Tercatat di Seluruh Akun': 'Jumlah Kekayaan Semua Akaun',
+        'Gabungan saldo awal akun + arus kas transaksi per akun': 'Gabungan baki awal akaun + aliran tunai transaksi',
+        'Transfer Antar Dompet': 'Pindahan Antara Dompet',
+        'Tambah Akun Baru': 'Tambah Akaun Baru',
+        'Catatan Utang & Piutang': 'Rekod Hutang & Piutang',
+        'Provider AI': 'Penyedia AI',
+        'Model AI': 'Model AI',
+        'Mode Lokal': 'Mod Tempatan',
+        'Kalkulator Dana Darurat & Zakat Maal': 'Kalkulator Dana Kecemasan & Zakat'
+      };
+      const EXTRA_MISSING_ZH = {
+        'Total Kekayaan Tercatat di Seluruh Akun': '全部账户总资产',
+        'Gabungan saldo awal akun + arus kas transaksi per akun': '各账户初始余额与交易流水总和',
+        'Transfer Antar Dompet': '账户间转账',
+        'Tambah Akun Baru': '添加新账户',
+        'Catatan Utang & Piutang': '借入与借出记录',
+        'Provider AI': 'AI 提供商',
+        'Model AI': 'AI 模型',
+        'Mode Lokal': '本地模式',
+        'Kalkulator Dana Darurat & Zakat Maal': '应急基金与天课计算器'
+      };
+      const EXTRA_MISSING_AR = {
+        'Total Kekayaan Tercatat di Seluruh Akun': 'إجمالي الثروة في جميع الحسابات',
+        'Gabungan saldo awal akun + arus kas transaksi per akun': 'مجموع الأرصدة الافتتاحية والتدفق النقدي لكل حساب',
+        'Transfer Antar Dompet': 'تحويل بين المحافظ',
+        'Tambah Akun Baru': 'إضافة حساب جديد',
+        'Catatan Utang & Piutang': 'سجل الديون والمستحقات',
+        'Provider AI': 'مزوّد AI',
+        'Model AI': 'نموذج AI',
+        'Mode Lokal': 'الوضع المحلي',
+        'Kalkulator Dana Darurat & Zakat Maal': 'حاسبة صندوق الطوارئ والزكاة'
+      };
+      Object.assign(I18N_EXTRA.ja, EXTRA_MISSING_JA);
+      Object.assign(I18N_EXTRA.en, EXTRA_MISSING_EN);
+      Object.assign(I18N_EXTRA.ms, EXTRA_MISSING_MS);
+      Object.assign(I18N_EXTRA.zh, EXTRA_MISSING_ZH);
+      Object.assign(I18N_EXTRA.ar, EXTRA_MISSING_AR);
+
+      const EXTRA_MISSING_VI_FULL = {
+        'Total Kekayaan Tercatat di Seluruh Akun': 'Tổng tài sản trên tất cả tài khoản',
+        'Gabungan saldo awal akun + arus kas transaksi per akun': 'Tổng hợp số dư đầu kỳ + dòng tiền giao dịch theo tài khoản',
+        'Transfer Antar Dompet': 'Chuyển giữa các ví',
+        'Tambah Akun Baru': 'Thêm tài khoản mới',
+        'Catatan Utang & Piutang': 'Ghi chép Nợ & Cho vay',
+        'Pantau siapa yang berutang ke kamu atau kewajiban yang perlu dibayar': 'Theo dõi người đang nợ bạn và khoản bạn cần trả',
+        'Notifikasi otomatis saat waktunya menabung atau saat tabungan dipakai': 'Cảnh báo tự động khi đến lúc tiết kiệm hoặc rút tiền tiết kiệm',
+        'Hubungkan Bang Domi ke ChatGPT, Gemini, Claude, Groq, DeepSeek, atau OpenRouter': 'Kết nối Bang Domi với ChatGPT, Gemini, Claude, Groq, DeepSeek hoặc OpenRouter',
+        'Aktifkan pengingat bulanan waktunya menabung': 'Bật nhắc nhở tiết kiệm hàng tháng',
+        'Tanggal Pengingat (1–28)': 'Ngày nhắc (1–28)',
+        'Target Setor Bulanan (Rp)': 'Mục tiêu gửi hàng tháng',
+        'Beri peringatan keras saat Dana Darurat / Investasi ditarik atau dipakai': 'Cảnh báo mạnh khi rút hoặc dùng Quỹ khẩn cấp / Đầu tư',
+        'Provider AI': 'Nhà cung cấp AI',
+        'Model AI': 'Mô hình AI',
+        'Sertakan konteks keuangan live agar AI bisa memberi saran personal': 'Kèm ngữ cảnh tài chính trực tiếp để AI tư vấn cá nhân hóa',
+        'Mode Lokal': 'Chế độ cục bộ',
+        'Jenis': 'Loại',
+        'Nama Orang / Pihak': 'Tên người / Đối tác',
+        'Nominal (Rp)': 'Số tiền',
+        'Jatuh Tempo (Opsional)': 'Hạn trả (Tùy chọn)',
+        'Simpan Catatan': 'Lưu ghi chép',
+        'Aksi': 'Thao tác',
+        'Tanggal': 'Ngày',
+        'Deskripsi': 'Mô tả',
+        'Kategori': 'Danh mục',
+        'Nominal': 'Số tiền',
+        'Semua Kategori': 'Tất cả danh mục',
+        'Semua Jenis': 'Tất cả loại',
+        'Panduan pembagian gaji atau pemasukan ke tiap pos.': 'Hướng dẫn phân chia lương hoặc thu nhập vào từng mục.',
+        'Kalkulator Pembagian Gaji': 'Công cụ chia lương',
+        'Berfungsi penuh online & offline': 'Hoạt động đầy đủ trực tuyến & ngoại tuyến',
+        'Gaji Terakhir': 'Lương gần nhất',
+        'Salin': 'Sao chép',
+        'Nominal Pemasukan / Gaji (Rp)': 'Số tiền thu nhập / lương',
+        'Rincian Alokasi': 'Chi tiết phân bổ',
+        'Distribusi dari nominal pemasukan aktif Anda': 'Phân bổ từ số tiền thu nhập hiện tại của bạn',
+        'Kalkulator Dana Darurat & Zakat Maal': 'Máy tính Quỹ khẩn cấp & Zakat',
+        'Hitung target dana darurat ideal & estimasi zakat maal 2,5% (offline)': 'Tính quỹ khẩn cấp lý tưởng & ước tính Zakat 2,5% (ngoại tuyến)',
+        'Simulasi Investasi (Compound)': 'Mô phỏng đầu tư (Lãi kép)',
+        'Hitung proyeksi dana jangka panjang offline tanpa internet': 'Tính dự phóng dài hạn ngoại tuyến'
+      };
+      if (!I18N_EXTRA.vi) I18N_EXTRA.vi = {};
+      Object.assign(I18N_EXTRA.vi, EXTRA_MISSING_VI_FULL, {
+        'Piutang (Orang lain berutang ke saya)': 'Cho vay (Người khác nợ tôi)',
+        'Utang (Saya berutang ke orang lain)': 'Đi vay (Tôi nợ người khác)'
+      });
+      Object.assign(I18N_EXTRA.en, {
+        'Piutang (Orang lain berutang ke saya)': 'Receivable (Others owe me)',
+        'Utang (Saya berutang ke orang lain)': 'Debt (I owe others)'
+      });
+      Object.assign(I18N_EXTRA.ja, {
+        'Piutang (Orang lain berutang ke saya)': '貸付（相手から受け取る）',
+        'Utang (Saya berutang ke orang lain)': '借入（自分が支払う）'
+      });
+      Object.assign(I18N_EXTRA.zh, {
+        'Piutang (Orang lain berutang ke saya)': '应收款（他人欠我）',
+        'Utang (Saya berutang ke orang lain)': '应付款（我欠他人）'
+      });
+      Object.assign(I18N_EXTRA.ms, {
+        'Piutang (Orang lain berutang ke saya)': 'Piutang (Orang lain berhutang)',
+        'Utang (Saya berutang ke orang lain)': 'Hutang (Saya berhutang)'
+      });
+      Object.assign(I18N_EXTRA.en, {
+        'Jenis': 'Type', 'Nama Orang / Pihak': 'Person / Party Name', 'Nominal (Rp)': 'Amount', 'Jatuh Tempo (Opsional)': 'Due Date (Optional)',
+        'Simpan Catatan': 'Save Record', 'Aksi': 'Action', 'Semua Kategori': 'All Categories', 'Semua Jenis': 'All Types',
+        'Gaji Terakhir': 'Last Income', 'Salin': 'Copy', 'Nominal Pemasukan / Gaji (Rp)': 'Income / Salary Amount', 'Mode Lokal': 'Local Mode'
+      });
+      Object.assign(I18N_EXTRA.ja, {
+        'Jenis': '種別', 'Nama Orang / Pihak': '相手名', 'Nominal (Rp)': '金額', 'Jatuh Tempo (Opsional)': '期日（任意）',
+        'Simpan Catatan': '記録を保存', 'Aksi': '操作', 'Semua Kategori': 'すべてのカテゴリ', 'Semua Jenis': 'すべての種別',
+        'Gaji Terakhir': '前回の収入', 'Salin': 'コピー', 'Nominal Pemasukan / Gaji (Rp)': '収入・給与額'
+      });
+      Object.assign(I18N_EXTRA.zh, {
+        'Jenis': '类型', 'Nama Orang / Pihak': '对方名称', 'Nominal (Rp)': '金额', 'Jatuh Tempo (Opsional)': '到期日（可选）',
+        'Simpan Catatan': '保存记录', 'Aksi': '操作', 'Semua Kategori': '全部分类', 'Semua Jenis': '全部类型',
+        'Gaji Terakhir': '上次收入', 'Salin': '复制', 'Nominal Pemasukan / Gaji (Rp)': '收入/工资金额'
+      });
+      Object.assign(I18N_EXTRA.ms, {
+        'Jenis': 'Jenis', 'Nama Orang / Pihak': 'Nama Pihak', 'Nominal (Rp)': 'Jumlah', 'Jatuh Tempo (Opsional)': 'Tarikh Akhir (Pilihan)',
+        'Simpan Catatan': 'Simpan Rekod', 'Aksi': 'Tindakan', 'Semua Kategori': 'Semua Kategori', 'Semua Jenis': 'Semua Jenis',
+        'Gaji Terakhir': 'Gaji Terakhir', 'Salin': 'Salin', 'Nominal Pemasukan / Gaji (Rp)': 'Jumlah Pendapatan / Gaji'
+      });
+
+
+      Object.assign(I18N_EXTRA.ja, {
+        'Batas Anggaran Bulanan': '月間予算の上限',
+        'Belum Diatur': '未設定',
+        'Total Modal Disetor': '累計投資元本',
+        'Estimasi Imbal Hasil': '推定運用益',
+        'Proyeksi Nilai Akhir': '将来評価額',
+        'Target Dana Darurat Ideal': '理想の緊急資金目標',
+        'Nisab Zakat (85g Emas)': 'ザカート基準 (金85g)',
+        'Estimasi Zakat Maal (2,5%)': '推定ザカート (2.5%)',
+        'Estimasi Zakat Maal (Di Bawah Nisab)': 'ザカート目安（基準未満）',
+        'Modal Awal (Rp)': '初期元本',
+        'Setoran Rutin / Bulan (Rp)': '毎月積立額',
+        'Estimasi Return / Tahun (%)': '想定年利 (%)',
+        'Jangka Waktu (Tahun)': '積立期間 (年)',
+        'Pengeluaran Bulanan (Rp)': '月間支出',
+        'Status Tanggungan': '扶養状況',
+        'Total Harta Bersih (Rp)': '純資産合計',
+        'Harga Emas / Gram Acuan (Rp)': '金価格 / グラム基準',
+        'Edukasi': '参考計算',
+        'Tanggal': '日付', 'Deskripsi': '内容', 'Kategori': 'カテゴリ', 'Nominal': '金額',
+        'Kode': 'コード', 'Emiten': '銘柄名', 'Status Referensi': '参考シグナル', 'Harga Ref.': '参考価格'
+      });
+      Object.assign(I18N_EXTRA.en, {
+        'Batas Anggaran Bulanan': 'Monthly Budget Limit',
+        'Belum Diatur': 'Not Set',
+        'Total Modal Disetor': 'Total Principal Deposited',
+        'Estimasi Imbal Hasil': 'Estimated Returns',
+        'Proyeksi Nilai Akhir': 'Projected Final Value',
+        'Target Dana Darurat Ideal': 'Ideal Emergency Fund Target',
+        'Nisab Zakat (85g Emas)': 'Zakat Nisab (85g Gold)',
+        'Estimasi Zakat Maal (2,5%)': 'Estimated Zakat Maal (2.5%)',
+        'Estimasi Zakat Maal (Di Bawah Nisab)': 'Zakat Maal (Below Nisab)',
+        'Modal Awal (Rp)': 'Initial Principal',
+        'Setoran Rutin / Bulan (Rp)': 'Monthly Contribution',
+        'Estimasi Return / Tahun (%)': 'Est. Annual Return (%)',
+        'Jangka Waktu (Tahun)': 'Duration (Years)',
+        'Pengeluaran Bulanan (Rp)': 'Monthly Expenses',
+        'Status Tanggungan': 'Household Status',
+        'Total Harta Bersih (Rp)': 'Total Net Wealth',
+        'Harga Emas / Gram Acuan (Rp)': 'Reference Gold / Gram',
+        'Edukasi': 'Educational',
+        'Tanggal': 'Date', 'Deskripsi': 'Description', 'Kategori': 'Category', 'Nominal': 'Amount',
+        'Kode': 'Ticker', 'Emiten': 'Company', 'Status Referensi': 'Reference Status', 'Harga Ref.': 'Ref. Price'
+      });
+      Object.assign(I18N_EXTRA.vi, {
+        'Batas Anggaran Bulanan': 'Hạn mức ngân sách tháng',
+        'Belum Diatur': 'Chưa đặt',
+        'Total Modal Disetor': 'Tổng vốn đã nạp',
+        'Estimasi Imbal Hasil': 'Lợi nhuận ước tính',
+        'Proyeksi Nilai Akhir': 'Giá trị dự kiến cuối kỳ',
+        'Target Dana Darurat Ideal': 'Mục tiêu quỹ khẩn cấp',
+        'Nisab Zakat (85g Emas)': 'Ngưỡng Zakat (85g vàng)',
+        'Estimasi Zakat Maal (Di Bawah Nisab)': 'Zakat (Dưới ngưỡng)',
+        'Modal Awal (Rp)': 'Vốn ban đầu',
+        'Setoran Rutin / Bulan (Rp)': 'Góp hàng tháng',
+        'Estimasi Return / Tahun (%)': 'Lợi suất năm (%)',
+        'Jangka Waktu (Tahun)': 'Thời hạn (năm)',
+        'Pengeluaran Bulanan (Rp)': 'Chi tiêu hàng tháng',
+        'Status Tanggungan': 'Tình trạng gia đình',
+        'Total Harta Bersih (Rp)': 'Tổng tài sản ròng',
+        'Harga Emas / Gram Acuan (Rp)': 'Giá vàng / gram',
+        'Edukasi': 'Tham khảo',
+        'Kode': 'Mã', 'Emiten': 'Doanh nghiệp', 'Status Referensi': 'Tín hiệu tham khảo', 'Harga Ref.': 'Giá tham khảo'
+      });
+      Object.assign(I18N_EXTRA.zh, {
+        'Batas Anggaran Bulanan': '每月预算上限',
+        'Belum Diatur': '未设置',
+        'Total Modal Disetor': '累计投入本金',
+        'Estimasi Imbal Hasil': '预估收益',
+        'Proyeksi Nilai Akhir': '预计期末价值',
+        'Target Dana Darurat Ideal': '理想应急基金目标',
+        'Nisab Zakat (85g Emas)': '天课起征点 (85克黄金)',
+        'Edukasi': '参考教育',
+        'Tanggal': '日期', 'Deskripsi': '说明', 'Kategori': '分类', 'Nominal': '金额',
+        'Kode': '代码', 'Emiten': '股票名称', 'Status Referensi': '参考信号', 'Harga Ref.': '参考价'
+      });
+      Object.assign(I18N_EXTRA.ms, {
+        'Batas Anggaran Bulanan': 'Had Bajet Bulanan',
+        'Belum Diatur': 'Belum Ditetapkan',
+        'Total Modal Disetor': 'Jumlah Modal Disimpan',
+        'Estimasi Imbal Hasil': 'Anggaran Pulangan',
+        'Proyeksi Nilai Akhir': 'Unjuran Nilai Akhir',
+        'Target Dana Darurat Ideal': 'Sasaran Dana Kecemasan Ideal',
+        'Edukasi': 'Edukasi'
+      });
+      Object.assign(I18N_EXTRA.ar, {
+        'Batas Anggaran Bulanan': 'حد الميزانية الشهرية',
+        'Belum Diatur': 'غير محدد',
+        'Total Modal Disetor': 'إجمالي رأس المال المودع',
+        'Estimasi Imbal Hasil': 'العائد المتوقع',
+        'Proyeksi Nilai Akhir': 'القيمة النهائية المتوقعة',
+        'Target Dana Darurat Ideal': 'هدف صندوق الطوارئ المثالي',
+        'Edukasi': 'تثقيفي'
+      });
+
+      const I18N_EXTRA_SELECTORS = '#page-ai .page-sub, #page-wallets .page-sub, #page-allocation .page-sub, #page-goals .page-sub, #page-history .page-sub, #page-market .page-sub, #page-settings .page-sub, .card-subtitle, .card-title, #btnEditBudget, #btnOpenApiSettings, #budgetStatusBadge, #compoundSimCard .kpi-badge, #monthlyBudgetCard .card-title span:first-child, #btnOpenTransfer, #btnAddWallet span:last-child, #aiEngineBadge, #settingsAiStatusBadge, #btnUseLastIncome, #btnCopyAlloc, label[for="allocIncomeInput"], #debtForm label, #debtForm button[type="submit"], .form-group > label, .inline-check > span, .sim-res-lbl, th, #efZakatCard .kpi-badge, #filterCategory option:first-child, #filterType option:first-child, #debtType option';
+      let _i18nOriginalsCaptured = false;
+      function captureI18nOriginals() {
+        if (_i18nOriginalsCaptured) return;
+        _i18nOriginalsCaptured = true;
+        document.querySelectorAll(I18N_EXTRA_SELECTORS).forEach(el => {
+          if (el.children && el.children.length > 0 && el.classList.contains('card-title')) return;
+          el.dataset.i18nOrig = el.textContent.replace(/\s+/g, ' ').trim();
+        });
+      }
+      // Capture immediately at script parse time before any language switch mutates DOM text
+      captureI18nOriginals();
+
       function applyExtraTranslations(code) {
+        captureI18nOriginals();
         const dict = I18N_EXTRA[code];
         const enFallback = I18N_EXTRA.en || {};
-        const selectors = '.page-sub, .card-subtitle, .card-title, #btnEditBudget, #btnOpenApiSettings, #budgetStatusBadge, #compoundSimCard .kpi-badge, #monthlyBudgetCard .card-title span:first-child';
-        document.querySelectorAll(selectors).forEach(el => {
+        document.querySelectorAll(I18N_EXTRA_SELECTORS).forEach(el => {
           if (el.children && el.children.length > 0 && el.classList.contains('card-title')) return;
-          if (!el.dataset.i18nOrig) {
-            el.dataset.i18nOrig = el.textContent.replace(/\s+/g, ' ').trim();
-          }
           const orig = el.dataset.i18nOrig;
           if (!orig) return;
           if (code === 'id') {
@@ -3285,6 +4095,7 @@
         const d = I18N[code] || I18N.id;
         document.documentElement.lang = code;
         document.documentElement.dir = d.dir || 'ltr';
+        applyExtraTranslations(code);
 
         const setTxt = (q, val) => { const el = document.querySelector(q); if (el && val) el.textContent = val; };
         const tbCode = document.getElementById('topbarLangCode');
@@ -3355,7 +4166,17 @@
         const bkSubEl = document.querySelector('#page-settings section.card:last-of-type .card-subtitle');
         if (bkSubEl) bkSubEl.textContent = d.bkSub;
 
-        applyExtraTranslations(code);
+        const aiDict = AI_CHAT_I18N[code] || AI_CHAT_I18N.en;
+        const aiInp = document.getElementById('aiChatInput');
+        if (aiInp && aiDict && aiDict.ph) aiInp.placeholder = aiDict.ph;
+        if (typeof renderAiQuickChips === 'function') renderAiQuickChips(code);
+        if (aiDict && aiDict.greet && Array.isArray(state.chat) && state.chat.length === 1 && state.chat[0].role === 'ai') {
+          state.chat[0].text = getAiGreetingText(code);
+          if (typeof renderChatMessages === 'function') renderChatMessages();
+        }
+        const hd = HEALTH_I18N[code] || HEALTH_I18N.en;
+        const hTitle = document.querySelector('#page-ai .health-card-title, #page-ai .ai-left .card-title');
+        if (typeof renderAIPage === 'function') renderAIPage();
         const ovCards = document.querySelectorAll('#page-overview .card-title');
         if (ovCards[0]) ovCards[0].textContent = d.cfTitle;
         if (ovCards[1]) ovCards[1].textContent = d.distTitle;
@@ -3368,6 +4189,19 @@
           setTxt('#sidebarApiLabel', d.localMode);
           setTxt('#sidebarApiSub', d.clickApi);
         }
+        // Localize placeholders & allocation quick amount buttons to active currency
+        const hSrch = document.getElementById('filterSearch');
+        if (hSrch && d && d.search) hSrch.placeholder = d.search;
+        document.querySelectorAll('.preset-btn[data-preset], .quick-income-btn[data-income], #page-allocation .chip-btn[data-income], #page-allocation button[data-amount]').forEach(btn => {
+          const val = Number(btn.dataset.preset || btn.dataset.income || btn.dataset.amount || 0);
+          if (val > 0) btn.textContent = formatRupiah(val);
+        });
+        const dn = document.getElementById('debtPerson');
+        if (dn) dn.placeholder = ({id:'Contoh: Budi / Toko A',en:'e.g. Alex / Store A',vi:'VD: Minh / Cửa hàng A',ja:'例：田中さん / A店',zh:'例如：小明 / A店',ms:'Contoh: Ali / Kedai A',ar:'مثال: أحمد / متجر أ',th:'เช่น เอ / ร้าน A',tl:'Hal: Juan / Tindahan A'})[code] || 'e.g. Name / Store';
+        if (typeof renderQuote === 'function') renderQuote();
+        if (typeof renderWallets === 'function') renderWallets();
+        if (typeof renderAllocation === 'function') renderAllocation();
+        if (typeof renderDebts === 'function') renderDebts();
         renderLangPickers();
       }
 
@@ -3393,7 +4227,7 @@
       }
 
       // Rotating 1-sentence financial wisdom quote (rotates sequentially on every open/refresh)
-      const QUOTE_IDX_KEY = 'neraca_quote_index_v1';
+      const QUOTE_IDX_KEY = 'daku_quote_index_v1';
       let currentQuoteIndex = 0;
       function initDailyQuote() {
         try {
@@ -3406,7 +4240,8 @@
         renderQuote();
       }
       function renderQuote() {
-        const item = FINANCE_QUOTES[currentQuoteIndex] || FINANCE_QUOTES[0];
+        const qList = (typeof getAppLang === 'function' && FINANCE_QUOTES_I18N[getAppLang()]) || FINANCE_QUOTES_I18N.en || FINANCE_QUOTES;
+        const item = qList[currentQuoteIndex % qList.length] || qList[0];
         const txt = document.getElementById('dailyQuoteText');
         const auth = document.getElementById('dailyQuoteAuthor');
         if (!txt || !auth) return;
@@ -3451,7 +4286,7 @@
               <button type="button" class="btn-danger-ghost" data-action="delete-wallet" data-id="${escapeHtml(w.id)}" title="Hapus akun">${svgIcon('trash', 14)}</button>
             </div>
             <div class="wallet-bal tabular">${formatRupiah(bal)}</div>
-            <div class="input-hint tabular">Saldo awal: ${formatRupiah(w.initialBalance)}</div>
+            <div class="input-hint tabular">${({id:'Saldo awal',en:'Opening balance',vi:'Số dư đầu kỳ',ja:'初期残高',zh:'初始余额',ms:'Baki awal',ar:'الرصيد الافتتاحي',th:'ยอดเริ่มต้น',tl:'Panimulang balanse'})[getAppLang()] || 'Opening balance'}: ${formatRupiah(w.initialBalance)}</div>
           </div>`;
         }).join('');
         document.getElementById('walletsGrandTotal').textContent = formatRupiah(grand);
@@ -3700,7 +4535,7 @@
           mLbl.textContent = state.aiSettings.model;
         } else {
           lbl.textContent = 'Mode Lokal';
-          sub.textContent = 'Asisten Dompetin siap';
+          sub.textContent = 'Daku AI';
           badge.textContent = 'Mode Lokal';
           badge.className = 'kpi-badge warn';
           mLbl.textContent = 'Offline-Ready';
@@ -3918,8 +4753,17 @@
       let lastChartLabels = [];
 
       function formatAssetVal(num, unit) {
-        if (unit === 'pts') return `${Number(num).toLocaleString('id-ID', { maximumFractionDigits: 2 })} pts`;
-        return formatRupiah(num);
+        const n = Number(num) || 0;
+        if (unit === 'pts') return `${n.toLocaleString('en-US', { maximumFractionDigits: 2 })} pts`;
+        if (unit && unit !== 'Rp') {
+          const dec = (unit === '₫' || unit === '¥') ? 0 : 2;
+          const sep = (unit === '₫') ? '.' : ',';
+          const decSep = (unit === '₫') ? ',' : '.';
+          const parts = Math.abs(n).toFixed(dec).split('.');
+          parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, sep);
+          return (n < 0 ? '-' : '') + unit + (dec > 0 ? parts[0] + decSep + parts[1] : parts[0]);
+        }
+        return formatRupiah(n);
       }
 
       function buildSeriesForTimeframe(basePrice, tf, seedStr) {
@@ -4009,8 +4853,8 @@
 
         const prevClose = Number(activeChartAsset.prevClose) || pts[0];
         const openVal = Number(activeChartAsset.open) || pts[0];
-        const hi = (activeChartTf === '1H' && activeChartAsset.high) ? Number(activeChartAsset.high) : Math.max(...pts);
-        const lo = (activeChartTf === '1H' && activeChartAsset.low) ? Number(activeChartAsset.low) : Math.min(...pts);
+        const hi = (activeChartTf === '1H' && activeChartAsset.high) ? Math.max(Number(activeChartAsset.high), ...pts) : Math.max(...pts);
+        const lo = (activeChartTf === '1H' && activeChartAsset.low) ? Math.min(Number(activeChartAsset.low), ...pts) : Math.min(...pts);
         const hi52 = Number(activeChartAsset.hi52) || Math.max(...pts) * 1.18;
         const lo52 = Number(activeChartAsset.lo52) || Math.min(...pts) * 0.78;
         const activeIdx = (chartHoverIdx !== null && chartHoverIdx >= 0 && chartHoverIdx < pts.length) ? chartHoverIdx : pts.length - 1;
@@ -4034,10 +4878,15 @@
         setGf('gfPE', activeChartAsset.pe);
         setGf('gfDiv', activeChartAsset.divYield);
         setGf('gfQtrDiv', activeChartAsset.qtrDiv);
-        const srcTag = activeChartAsset.isLive ? 'Harga saat ini LIVE tersinkronisasi.' : 'Harga referensi/cache terakhir.';
+        const cI18n = CHART_MODAL_I18N[(state && state.uiSettings && state.uiSettings.lang) || 'id'] || CHART_MODAL_I18N.en;
+        const cHintEl = document.getElementById('chartModalHint');
+        const cSigEl = document.getElementById('chartModalSigLbl');
+        if (cHintEl) cHintEl.textContent = cI18n.hint;
+        if (cSigEl) cSigEl.textContent = cI18n.sig;
+        const srcTag = activeChartAsset.isLive ? cI18n.live : cI18n.cache;
         document.getElementById('chartModalNote').textContent = activeChartAsset.reason
-          ? `${activeChartAsset.reason} ${srcTag} (Kurva historis ${activeChartTf} adalah tren simulasi).`
-          : `${srcTag} (Kurva historis ${activeChartTf} adalah tren simulasi).`;
+          ? `${activeChartAsset.reason} ${srcTag} (${activeChartTf} · ${cI18n.sim})`
+          : `${srcTag} (${activeChartTf} · ${cI18n.sim})`;
 
         const cv = document.getElementById('assetChartCanvas');
         if (!cv) return;
@@ -4052,9 +4901,14 @@
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         ctx.clearRect(0, 0, W, H);
 
-        const padL = 48, padR = 12, padT = 34, padB = 24;
+        const padL = 54, padR = 12, padT = 34, padB = 24;
         const plotW = W - padL - padR, plotH = H - padT - padB;
-        const span = Math.max(1e-6, hi - lo);
+        const dataMin = Math.min(...pts, prevClose);
+        const dataMax = Math.max(...pts, prevClose);
+        const rawSpan = Math.max(1e-6, dataMax - dataMin);
+        const plotMin = dataMin - rawSpan * 0.08;
+        const plotMax = dataMax + rawSpan * 0.08;
+        const span = Math.max(1e-6, plotMax - plotMin);
         const color = chgPct >= 0 ? '#10B981' : '#FB7185';
         const fillTop = chgPct >= 0 ? 'rgba(16,185,129,0.30)' : 'rgba(251,113,133,0.30)';
 
@@ -4063,7 +4917,7 @@
         ctx.textAlign = 'right';
         ctx.textBaseline = 'middle';
         for (let g = 0; g <= 3; g++) {
-          const val = hi - (g / 3) * span;
+          const val = plotMax - (g / 3) * span;
           const y = padT + (g / 3) * plotH;
           ctx.strokeStyle = 'rgba(255,255,255,0.07)';
           ctx.lineWidth = 1;
@@ -4083,7 +4937,7 @@
         });
 
         // Prev close dotted baseline
-        const prevY = padT + (1 - Math.max(0, Math.min(1, (prevClose - lo) / span))) * plotH;
+        const prevY = padT + (1 - Math.max(0, Math.min(1, (prevClose - plotMin) / span))) * plotH;
         ctx.save();
         ctx.strokeStyle = 'rgba(255,255,255,0.35)';
         ctx.lineWidth = 1;
@@ -4093,8 +4947,14 @@
 
         const xy = pts.map((v, i) => ({
           x: padL + (i / Math.max(1, pts.length - 1)) * plotW,
-          y: padT + (1 - (v - lo) / span) * plotH
+          y: padT + (1 - Math.max(0, Math.min(1, (v - plotMin) / span))) * plotH
         }));
+
+        // Clipped plot region so curve & gradient never bleed outside box
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(padL, padT, plotW, plotH);
+        ctx.clip();
 
         // Area fill
         const grad = ctx.createLinearGradient(0, padT, 0, padT + plotH);
@@ -4114,6 +4974,7 @@
         ctx.strokeStyle = color;
         ctx.lineWidth = 2.4;
         ctx.stroke();
+        ctx.restore();
 
         // Interactive crosshair & floating tooltip when touching/dragging
         if (chartHoverIdx !== null && xy[activeIdx]) {
@@ -4152,37 +5013,70 @@
         }
       }
 
+      const MKT_I18N = {
+        id: { gold:'Emas / gram', commodity:'Komoditas (per gr)', fxSub:'Kurs Referensi', crypto:'Kripto', tapChart:'Ketuk grafik', updated:'Diperbarui', ref:'Data Referensi', bannerOn:'<strong>Online:</strong> Data otomatis diperbarui saat halaman dibuka. <strong>Ketuk kartu aset / saham mana saja</strong> untuk melihat grafik 1J hingga 10T.', bannerOff:'<strong>Mode Offline:</strong> Menampilkan cache pasar &amp; referensi terakhir. Semua fitur Daku tetap aktif 100%.', fxPair:'USD / IDR' },
+        en: { gold:'Gold / gram', commodity:'Commodity (per g)', fxSub:'Reference Rate', crypto:'Crypto', tapChart:'Tap for chart', updated:'Updated', ref:'Reference Data', bannerOn:'<strong>Online:</strong> Market data refreshes automatically. <strong>Tap any asset or stock card</strong> to view 1H–10Y charts.', bannerOff:'<strong>Offline Mode:</strong> Showing cached market reference data. All Daku features remain available.', fxPair:'USD / IDR' },
+        vi: { gold:'Vàng / gram', commodity:'Hàng hóa (mỗi g)', fxSub:'Tỷ giá tham khảo', crypto:'Tiền mã hóa', tapChart:'Chạm xem biểu đồ', updated:'Cập nhật', ref:'Dữ liệu tham khảo', bannerOn:'<strong>Trực tuyến:</strong> Dữ liệu tự động cập nhật. <strong>Chạm vào thẻ tài sản / cổ phiếu bất kỳ</strong> để xem biểu đồ 1H–10Y.', bannerOff:'<strong>Ngoại tuyến:</strong> Hiển thị dữ liệu thị trường đã lưu. Mọi tính năng Daku vẫn hoạt động đầy đủ.', fxPair:'USD / VND' },
+        ja: { gold:'金 / グラム', commodity:'コモディティ（1g）', fxSub:'参考レート', crypto:'暗号資産', tapChart:'タップでチャート', updated:'更新', ref:'参考データ', bannerOn:'<strong>オンライン：</strong>データは自動で更新されます。<strong>資産・株式カードをタップ</strong>してチャートを表示できます。', bannerOff:'<strong>オフライン：</strong>保存済みの参考市場データを表示しています。Dakuの通常機能はすべて利用できます。', fxPair:'USD / JPY' },
+        zh: { gold:'黄金 / 克', commodity:'大宗商品（每克）', fxSub:'参考汇率', crypto:'加密货币', tapChart:'点击查看图表', updated:'已更新', ref:'参考数据', bannerOn:'<strong>在线：</strong>市场数据自动刷新。<strong>点击任意资产或股票卡片</strong>查看图表。', bannerOff:'<strong>离线模式：</strong>显示本地缓存的参考数据。Daku 其余功能均可正常使用。', fxPair:'USD / CNY' },
+        ms: { gold:'Emas / gram', commodity:'Komoditi (per g)', fxSub:'Kadar Rujukan', crypto:'Kripto', tapChart:'Ketuk untuk carta', updated:'Dikemas kini', ref:'Data Rujukan', bannerOn:'<strong>Dalam talian:</strong> Data pasaran dikemas kini secara automatik. <strong>Ketuk mana-mana kad aset / saham</strong> untuk melihat carta.', bannerOff:'<strong>Mod Luar Talian:</strong> Memaparkan cache rujukan pasaran terakhir.', fxPair:'USD / MYR' },
+        th: { gold:'ทองคำ / กรัม', commodity:'สินค้าโภคภัณฑ์ (กรัม)', fxSub:'อัตราอ้างอิง', crypto:'คริปโต', tapChart:'แตะดูกราฟ', updated:'อัปเดต', ref:'ข้อมูลอ้างอิง', bannerOn:'<strong>ออนไลน์:</strong> ข้อมูลตลาดอัปเดตอัตโนมัติ <strong>แตะการ์ดสินทรัพย์หรือหุ้น</strong>เพื่อดูกราฟ', bannerOff:'<strong>ออฟไลน์:</strong> แสดงข้อมูลตลาดที่บันทึกไว้ล่าสุด', fxPair:'USD / THB' },
+        tl: { gold:'Ginto / gramo', commodity:'Kalakal (bawat g)', fxSub:'Reference Rate', crypto:'Crypto', tapChart:'I-tap para sa chart', updated:'Na-update', ref:'Reference Data', bannerOn:'<strong>Online:</strong> Awtomatikong nagre-refresh ang market data. <strong>I-tap ang anumang card</strong> para makita ang chart.', bannerOff:'<strong>Offline Mode:</strong> Ipinapakita ang huling naka-save na market data.', fxPair:'USD / PHP' },
+        ar: { gold:'الذهب / جرام', commodity:'سلع (لكل جرام)', fxSub:'سعر مرجعي', crypto:'عملات رقمية', tapChart:'اضغط لعرض الرسم', updated:'تحديث', ref:'بيانات مرجعية', bannerOn:'<strong>متصل:</strong> يتم تحديث بيانات السوق تلقائيًا. <strong>اضغط على أي بطاقة</strong> لعرض الرسم البياني.', bannerOff:'<strong>غير متصل:</strong> يتم عرض آخر بيانات مرجعية محفوظة.', fxPair:'USD / SAR' }
+      };
+
+      function getMktDict() {
+        const lang = (state && state.uiSettings && state.uiSettings.lang) || 'id';
+        return MKT_I18N[lang] || MKT_I18N.en;
+      }
+
       function renderMarket() {
         const cache = state.marketCache || { updatedAt: '', usdIdr: 0, assets: [] };
         const online = navigator.onLine !== false;
         const banner = document.getElementById('marketStatusBanner');
         const updLbl = document.getElementById('marketUpdatedLabel');
-        updLbl.textContent = cache.updatedAt ? `Diperbarui: ${cache.updatedAt}` : 'Data Referensi';
+        const md = getMktDict(); updLbl.textContent = cache.updatedAt ? `${md.updated}: ${cache.updatedAt}` : md.ref;
+        const curCfg = getActiveCurrency();
+        const mktCardTitle = document.querySelector('#page-market .card-title');
+        const mktCardSub = document.querySelector('#page-market .card-subtitle');
+        if (mktCardTitle && curCfg.mktTitle) mktCardTitle.textContent = curCfg.mktTitle;
+        if (mktCardSub && curCfg.mktSub) mktCardSub.textContent = curCfg.mktSub;
 
         if (!online) {
           banner.className = 'callout warn';
-          banner.innerHTML = '<strong>Mode Offline:</strong> Menampilkan cache pasar &amp; referensi IHSG terakhir. Semua fitur keuangan Dompetin tetap aktif 100%.';
+          banner.innerHTML = md.bannerOff;
         } else {
           banner.className = 'callout';
-          banner.innerHTML = '<strong>Online:</strong> Data otomatis diperbarui saat halaman dibuka. <strong>Ketuk kartu aset / saham mana saja</strong> untuk melihat grafik 1J hingga 10T.';
+          banner.innerHTML = md.bannerOn;
         }
 
         const cards = [
-          { sym: 'IHSG', sub: 'Indeks IDX', priceNum: IDX_WATCHLIST[0].priceNum, unit: 'pts', price: formatAssetVal(IDX_WATCHLIST[0].priceNum, 'pts'), chg: IDX_WATCHLIST[0].chg, signal: IDX_WATCHLIST[0].signal, reason: IDX_WATCHLIST[0].reason }
+          { sym: getActiveWatchlist()[0].code, sub: getActiveWatchlist()[0].sector, priceNum: getActiveWatchlist()[0].priceNum, unit: 'pts', price: formatAssetVal(getActiveWatchlist()[0].priceNum, 'pts'), chg: getActiveWatchlist()[0].chg, signal: getActiveWatchlist()[0].signal, reason: getActiveWatchlist()[0].reason }
         ];
         if (cache.usdIdr > 0) {
-          cards.push({ sym: 'USD / IDR', sub: 'Kurs Referensi', priceNum: cache.usdIdr, unit: 'Rp', price: formatRupiah(cache.usdIdr), chg: 0.12, signal: 'Valas' });
+          const langCode = (state && state.uiSettings && state.uiSettings.lang) || 'id';
+          const fxVal = langCode === 'id'
+            ? formatRupiah(cache.usdIdr)
+            : (curCfg.sym + (cache.usdIdr * curCfg.rateFromIdr).toLocaleString('en-US', { maximumFractionDigits: curCfg.dec }));
+          cards.push({ sym: md.fxPair || 'USD / IDR', sub: md.fxSub, priceNum: cache.usdIdr, unit: 'Rp', price: fxVal, chg: 0.12, signal: md.fxSub });
         }
-        (cache.assets || []).forEach(a => cards.push(a));
+        (cache.assets || []).forEach(a => {
+          const isGold = /emas|gold|pax/i.test(a.sym || '') || /komoditas/i.test(a.sub || '');
+          const localizedSym = isGold ? md.gold : a.sym;
+          const localizedSub = isGold ? md.commodity : md.crypto;
+          const localizedPrice = formatRupiah(a.priceNum || 0) + (isGold ? ' / gr' : '');
+          cards.push(Object.assign({}, a, { sym: localizedSym, sub: localizedSub, price: localizedPrice }));
+        });
         if (!(cache.assets || []).length) {
-          cards.push({ sym: 'Emas / gram', sub: 'Komoditas (per gr)', priceNum: Math.round(46500000 / 31.1034768), unit: 'Rp', price: formatRupiah(Math.round(46500000 / 31.1034768)) + ' / gr', chg: 0.55, signal: 'Lindung Nilai' });
+          const gBase = Math.round(46500000 / 31.1034768);
+          cards.push({ sym: md.gold, sub: md.commodity, priceNum: gBase, unit: 'Rp', price: formatRupiah(gBase) + ' / gr', chg: 0.55, signal: md.commodity });
         }
 
         document.getElementById('marketCards').innerHTML = cards.map((c, idx) => `
           <div class="market-card clickable" data-mcard="${idx}">
             <div class="market-symbol"><span>${escapeHtml(c.sym)}</span><span class="cat-tag">${escapeHtml(c.sub)}</span></div>
             <div class="market-price tabular">${escapeHtml(c.price)}</div>
-            ${c.chg !== null && c.chg !== undefined ? `<div class="market-change tabular ${c.chg >= 0 ? 'up' : 'down'}">${c.chg >= 0 ? '+' : ''}${Number(c.chg).toFixed(2)}% (1H) · Ketuk grafik</div>` : `<div class="input-hint">Ketuk untuk grafik 1J–10T</div>`}
+            ${c.chg !== null && c.chg !== undefined ? `<div class="market-change tabular ${c.chg >= 0 ? 'up' : 'down'}">${c.chg >= 0 ? '+' : ''}${Number(c.chg).toFixed(2)}% (1D) · ${escapeHtml(md.tapChart)}</div>` : `<div class="input-hint">${escapeHtml(md.tapChart)}</div>`}
           </div>`).join('');
 
         document.querySelectorAll('#marketCards .market-card.clickable').forEach(el => {
@@ -4191,7 +5085,7 @@
 
         const tbody = document.getElementById('idxStockTableBody');
         if (tbody) {
-          tbody.innerHTML = IDX_WATCHLIST.map((s, idx) => `
+          tbody.innerHTML = getActiveWatchlist().map((s, idx) => `
             <tr class="idx-row-click" data-idx="${idx}">
               <td class="tabular" style="font-weight:700;color:var(--violet-bright);">${s.code}</td>
               <td>${escapeHtml(s.name)}</td>
@@ -4199,14 +5093,14 @@
               <td class="right tabular" style="font-weight:600;">${formatAssetVal(s.priceNum, s.unit)}</td>
             </tr>`).join('');
           tbody.querySelectorAll('tr.idx-row-click').forEach(tr => {
-            tr.addEventListener('click', () => openAssetChart(IDX_WATCHLIST[Number(tr.dataset.idx)]));
+            tr.addEventListener('click', () => openAssetChart(getActiveWatchlist()[Number(tr.dataset.idx)]));
           });
         }
 
         const recBox = document.getElementById('idxRecBox');
         if (recBox) {
-          const buys = IDX_WATCHLIST.filter(s => s.signalCls === 'good');
-          const avoids = IDX_WATCHLIST.filter(s => s.signalCls === 'alert');
+          const buys = getActiveWatchlist().filter(s => s.signalCls === 'good');
+          const avoids = getActiveWatchlist().filter(s => s.signalCls === 'alert');
           recBox.innerHTML = `
             <div class="insight-item good"><strong>Layak Pertimbangkan Beli (Bertahap):</strong> ${buys.map(s => `${s.code} (${s.sector})`).join(', ')}. Fokus fundamental solid &amp; likuiditas besar.</div>
             <div class="insight-item alert"><strong>Waspada / Hindari Sementara:</strong> ${avoids.map(s => `${s.code}`).join(', ')} serta saham gorengan volatilitas ekstrem. Jaga porsi risiko.</div>
@@ -4277,21 +5171,34 @@
       function renderAIPage() {
         updateApiStatusUI();
         const a = computeAnalytics();
+        const lang = (state && state.uiSettings && state.uiSettings.lang) || 'id';
+        const hd = HEALTH_I18N[lang] || HEALTH_I18N.en;
+        const hT = document.getElementById('aiHealthTitle');
+        const hS = document.getElementById('aiHealthSub');
+        if (hT) hT.textContent = hd.title;
+        if (hS) hS.textContent = hd.sub;
+        const locScoreLabel = a.score >= 80 ? hd.great : (a.score >= 65 ? hd.good : (a.score >= 50 ? hd.fair : hd.need));
         document.getElementById('aiScoreValue').textContent = a.score;
-        document.getElementById('aiScoreLabel').textContent = a.scoreLabel;
+        document.getElementById('aiScoreLabel').textContent = locScoreLabel;
         if (currentPage === 'ai') drawScoreRing('healthScoreCanvas', a.score, a.scoreColor);
 
         const insights = [];
-        if (a.savingRate >= 25) insights.push({ cls: 'good', html: `<strong>Rasio Tabungan Prima:</strong> ${formatPercent(a.savingRate)}.` });
-        else if (a.savingRate >= 15) insights.push({ cls: 'warn', html: `<strong>Rasio Tabungan Cukup:</strong> ${formatPercent(a.savingRate)}.` });
-        else insights.push({ cls: 'alert', html: `<strong>Rasio Tabungan Rendah:</strong> ${formatPercent(a.savingRate)}.` });
+        if (a.savingRate >= 25) insights.push({ cls: 'good', html: `<strong>${hd.savHi}:</strong> ${formatPercent(a.savingRate)}.` });
+        else if (a.savingRate >= 15) insights.push({ cls: 'warn', html: `<strong>${hd.savMid}:</strong> ${formatPercent(a.savingRate)}.` });
+        else insights.push({ cls: 'alert', html: `<strong>${hd.savLo}:</strong> ${formatPercent(a.savingRate)}.` });
         insights.push(a.emergencyMonths >= 6
-          ? { cls: 'good', html: `<strong>Dana Darurat Aman:</strong> ±${a.emergencyMonths.toFixed(1).replace('.', ',')} bln beban hidup.` }
-          : { cls: 'warn', html: `<strong>Dana Darurat:</strong> ±${a.emergencyMonths.toFixed(1).replace('.', ',')} bln (ideal ${formatRupiah(a.idealEmergency)}).` });
+          ? { cls: 'good', html: `<strong>${hd.efOk}:</strong> ±${a.emergencyMonths.toFixed(1)} ${hd.efMo}.` }
+          : { cls: 'warn', html: `<strong>${hd.efLow}:</strong> ±${a.emergencyMonths.toFixed(1)} ${hd.efMo} (${hd.efIdeal} ${formatRupiah(a.idealEmergency)}).` });
         insights.push(a.lifestylePct > 30
-          ? { cls: 'alert', html: `<strong>Gaya Hidup Tinggi:</strong> ${formatPercent(a.lifestylePct)}.` }
-          : { cls: 'good', html: `<strong>Gaya Hidup Terkendali:</strong> ${formatPercent(a.lifestylePct)}.` });
+          ? { cls: 'alert', html: `<strong>${hd.lifeHi}:</strong> ${formatPercent(a.lifestylePct)}.` }
+          : { cls: 'good', html: `<strong>${hd.lifeOk}:</strong> ${formatPercent(a.lifestylePct)}.` });
         document.getElementById('aiInsightCards').innerHTML = insights.map(i => `<div class="insight-item ${i.cls}">${i.html}</div>`).join('');
+
+        // Keep initial welcome greeting always synced with active language & currency
+        if (Array.isArray(state.chat) && state.chat.length === 1 && state.chat[0].role === 'ai') {
+          state.chat[0].text = getAiGreetingText(lang);
+        }
+        renderAiQuickChips(lang);
         renderChatMessages();
       }
 
@@ -4340,43 +5247,92 @@
         const goalsSummary = state.goals.map(g => `${g.name}: ${formatRupiah(g.saved)}/${formatRupiah(g.target)}`).join('; ');
         const cats = a.sortedCats.map(([k, v]) => `${k}: ${formatRupiah(v)}`).join('; ');
         const owner = (state.profile && state.profile.name) ? `Nama user: ${state.profile.name}. ` : '';
-        return `Kamu adalah Bang Domi, asisten & teman ngobrol di aplikasi Dompetin. Gaya bicaramu santai, ramah, hangat, agak akrab (pakai "aku/kamu" atau sesuaikan kalau user pakai "gue/lo"), nyambung diajak ngobrol apa aja termasuk obrolan santai di luar topik keuangan—jawab cepat, jelas, dan tuntas tanpa kaku. Jangan pakai simbol bintang berlebihan (**) atau format robotik; tulis seperti chat teman asli yang enak dibaca. ${owner}
-${state.aiSettings.includeContext ? `Konteks keuangan live (pakai kalau relevan): Saldo Bersih ${formatRupiah(a.net)}, Pemasukan ${formatRupiah(a.totalIncome)}, Pengeluaran ${formatRupiah(a.totalExpense)}, Rasio Tabungan ${formatPercent(a.savingRate)}, Skor ${a.score}/100, Kategori: ${cats || 'masih kosong'}, Target: ${goalsSummary || 'belum ada'}.` : ''}`;
+        const langMap = {
+          id: 'Bahasa Indonesia', en: 'English', ar: 'Arabic (العربية)', ms: 'Bahasa Melayu',
+          ja: 'Japanese (日本語)', zh: 'Simplified Chinese (中文)', th: 'Thai (ไทย)',
+          tl: 'Tagalog / Filipino', vi: 'Vietnamese (Tiếng Việt)', my: 'Burmese (မြန်မာ)',
+          lo: 'Lao (ລາວ)', km: 'Khmer (ខ្មែរ)'
+        };
+        const activeLang = (state.uiSettings && state.uiSettings.lang) || 'id';
+        const langName = langMap[activeLang] || 'Bahasa Indonesia';
+        const activeCur = (typeof LANG_CURRENCY !== 'undefined' && LANG_CURRENCY[activeLang]) ? LANG_CURRENCY[activeLang].code : 'IDR';
+        const langRule = activeLang === 'id'
+          ? 'Balas selalu dalam Bahasa Indonesia yang santai dan akrab.'
+          : `STRICT LANGUAGE & CURRENCY RULE: You MUST reply 100% in natural ${langName}. NEVER reply in Indonesian and NEVER mention Rupiah/Rp — always use ${activeCur} (${formatRupiah(0)} format) for all amounts.`;
+        return `${langRule} You are Bang Domi, a warm, friendly, human-like finance buddy in the Daku app. Avoid robotic formatting or excessive asterisks (**). ${owner}
+${state.aiSettings.includeContext ? `Live finance context: Net Balance ${formatRupiah(a.net)}, Income ${formatRupiah(a.totalIncome)}, Expenses ${formatRupiah(a.totalExpense)}, Saving Rate ${formatPercent(a.savingRate)}, Score ${a.score}/100, Categories: ${cats || 'none'}, Goals: ${goalsSummary || 'none'}.` : ''}
+${langRule}`;
       }
 
       function tryLocalAI(userText) {
         const lower = userText.trim().toLowerCase();
+        const lang = getAppLang();
+        const m = LOCAL_AI_MSG[lang] || LOCAL_AI_MSG.en;
         const a = computeAnalytics();
-        const logMatch = lower.match(/^(catat|tambah|input)\s+(pemasukan|gaji|bonus|pengeluaran|beli|bayar|makan)?\s*(.+?)\s+(\d[\d.,]*(?:\s*(?:jt|juta|rb|ribu|k))?)$/i);
+        const logMatch = lower.match(/^(catat|tambah|input|log|add|record)\s+(pemasukan|gaji|bonus|income|pengeluaran|beli|bayar|makan|expense|lunch|coffee)?\s*(.+?)\s+(\d[\d.,]*(?:\s*(?:jt|juta|rb|ribu|k))?)$/i);
         if (logMatch) {
           const amount = parseShorthandRupiah(logMatch[4]);
           if (amount > 0) {
             const kw = (logMatch[2] || '').toLowerCase();
-            const isIncome = kw === 'pemasukan' || kw === 'gaji' || kw === 'bonus';
+            const isIncome = ['pemasukan', 'gaji', 'bonus', 'income'].includes(kw);
             const desc = (logMatch[3] || '').trim();
             let cat = isIncome ? 'Investasi' : 'Kebutuhan Pokok';
             if (!isIncome) {
-              if (/listrik|air|sewa|kos|internet|tagih/.test(lower)) cat = 'Tagihan';
-              else if (/kopi|nonton|jalan|libur|game|gaya/.test(lower)) cat = 'Gaya Hidup';
-              else if (/darurat/.test(lower)) cat = 'Darurat';
-              else if (/invest|saham|emas|reksa/.test(lower)) cat = 'Investasi';
+              if (/listrik|air|sewa|kos|internet|tagih|bill|rent/.test(lower)) cat = 'Tagihan';
+              else if (/kopi|nonton|jalan|libur|game|gaya|coffee|movie/.test(lower)) cat = 'Gaya Hidup';
+              else if (/darurat|emerg/.test(lower)) cat = 'Darurat';
+              else if (/invest|saham|emas|reksa|stock|gold/.test(lower)) cat = 'Investasi';
             }
             recordTransaction({ type: isIncome ? 'income' : 'expense', category: cat, desc: desc ? desc[0].toUpperCase() + desc.slice(1) : cat, amount, date: getTodayISO() }, isIncome);
-            return { handled: true, source: 'Aksi Otomatis', text: `Tercatat!\n• ${isIncome ? 'Pemasukan' : 'Pengeluaran'}: ${desc}\n• Kategori: ${cat}\n• Nominal: ${formatRupiah(amount)}` };
+            return { handled: true, source: m.auto, text: `✓ ${desc} (${cat}) — ${formatRupiah(amount)}` };
           }
         }
-        const allocMatch = lower.match(/^alokasi\s+(\d[\d.,]*(?:\s*(?:jt|juta|rb|ribu|k))?)/i);
+        const allocMatch = lower.match(/^(alokasi|allocate|split)\s+(\d[\d.,]*(?:\s*(?:jt|juta|rb|ribu|k))?)/i);
         if (allocMatch) {
-          const amt = parseShorthandRupiah(allocMatch[1]);
+          const amt = parseShorthandRupiah(allocMatch[2]);
           if (amt > 0) {
             state.allocation.income = amt; saveState(); renderAllocation();
             const p = getActivePercentages();
-            return { handled: true, source: 'Aksi Otomatis', text: `Alokasi diperbarui ke ${formatRupiah(amt)}:\n` + BUCKET_META.map(b => `• ${b.label} (${p[b.key]}%): ${formatRupiah((amt * p[b.key]) / 100)}`).join('\n') };
+            return { handled: true, source: m.auto, text: m.alloc(formatRupiah(amt), BUCKET_META.map(b => `• ${getBucketText(b).label} (${p[b.key]}%): ${formatRupiah((amt * p[b.key]) / 100)}`).join('\n')) };
           }
         }
-        if (/terbesar|boros|pengeluaran/.test(lower)) return { handled: false, source: 'Mode Lokal', text: `3 pos terbesar:\n${a.sortedCats.slice(0, 3).map((c, i) => `${i + 1}. ${c[0]}: ${formatRupiah(c[1])}`).join('\n') || 'Belum ada data.'}` };
-        if (/darurat/.test(lower)) return { handled: false, source: 'Mode Lokal', text: `Dana Darurat ideal (6x beban hidup): ${formatRupiah(a.idealEmergency)}.\nTerkumpul: ${formatRupiah(a.emergencySaved)} (±${a.emergencyMonths.toFixed(1).replace('.', ',')} bln).` };
-        return { handled: false, source: 'Mode Lokal', text: `Saat ini kondisi keuanganmu mencatat saldo bersih ${formatRupiah(a.net)} dengan rasio tabungan ${formatPercent(a.savingRate)} (skor kesehatan ${a.score}/100).\n\nBang Domi siap bantu cek saldo, alokasi gaji, atau catat transaksi cepat seperti "catat makan 45000" kapan aja.` };
+        if (/terbesar|boros|pengeluaran|biggest|spending|gastos|支出|perbelanjaan|lớn nhất|أكبر|สูงสุด/.test(lower)) {
+          return { handled: false, source: m.local, text: `${m.topTitle}\n${a.sortedCats.slice(0, 3).map((c, i) => `${i + 1}. ${c[0]}: ${formatRupiah(c[1])}`).join('\n') || m.noData}` };
+        }
+        if (/darurat|emergency|緊急|kecemasan|应急|طوارئ|ฉุกเฉิน|khẩn cấp/.test(lower)) {
+          return { handled: false, source: m.local, text: m.ef(formatRupiah(a.idealEmergency), formatRupiah(a.emergencySaved), a.emergencyMonths.toFixed(1)) };
+        }
+        if (/alokasi|budget|配分|agihan|分配|توزيع|แบ่งงบ|phân bổ|sahod/.test(lower)) {
+          const p = getActivePercentages();
+          const inc = state.allocation.income || a.totalIncome || 0;
+          const lines = BUCKET_META.map(b => `• ${getBucketText(b).label} (${p[b.key]}%): ${formatRupiah((inc * p[b.key]) / 100)}`).join('\n');
+          return { handled: false, source: m.local, text: m.alloc(formatRupiah(inc), lines) };
+        }
+        if (/dompet|saldo|wallet|pitaka|balance|口座|钱包|محافظ|กระเป๋า|ví tiền/.test(lower)) {
+          const ws = (state.wallets || []).map(w => {
+            const bal = getWalletBalance ? getWalletBalance(w) : (Number(w.initialBalance) || 0);
+            return `• ${w.name}: ${formatRupiah(bal)}`;
+          });
+          const tot = (state.wallets || []).reduce((acc, w) => acc + (getWalletBalance ? getWalletBalance(w) : (Number(w.initialBalance) || 0)), 0);
+          return { handled: false, source: m.local, text: m.wallets(formatRupiah(tot), ws.join('\n')) };
+        }
+        if (/target|goal|ipon|目標|sasaran|目标|أهداف|เป้าหมาย|mục tiêu/.test(lower)) {
+          const gs = (state.goals || []).map(g => {
+            const pct = g.target > 0 ? Math.min(100, Math.round((g.saved / g.target) * 100)) : 0;
+            return `• ${g.name}: ${formatRupiah(g.saved)} / ${formatRupiah(g.target)} (${pct}%)`;
+          }).join('\n');
+          return { handled: false, source: m.local, text: m.goals(gs) };
+        }
+        if (/utang|piutang|debt|loan|pautang|借入|hutang|借贷|ديون|หนี้|nợ/.test(lower)) {
+          const ds = state.debts || [];
+          const piutang = ds.filter(x => x.type === 'piutang' && !x.paid).reduce((t, x) => t + (Number(x.amount) || 0), 0);
+          const utang = ds.filter(x => x.type === 'utang' && !x.paid).reduce((t, x) => t + (Number(x.amount) || 0), 0);
+          return { handled: false, source: m.local, text: m.debts(formatRupiah(piutang), formatRupiah(utang), ds.length) };
+        }
+        if (/hemat|tips|saving tip|tipid|節約|jimat|省钱|توفير|ประหยัด|tiết kiệm/.test(lower)) {
+          return { handled: false, source: m.local, text: m.tips };
+        }
+        return { handled: false, source: m.local, text: m.overview(formatRupiah(a.net), formatPercent(a.savingRate), a.score) };
       }
 
       async function sendAiPrompt(text) {
@@ -4390,7 +5346,8 @@ ${state.aiSettings.includeContext ? `Konteks keuangan live (pakai kalau relevan)
         if (prevEl) { prevEl.classList.add('hidden'); prevEl.innerHTML = ''; }
         const local = tryLocalAI(clean || 'halo');
         if ((!msgObj.media && local.handled) || !state.aiSettings.apiKey.trim() || navigator.onLine === false) {
-          state.chat.push({ role: 'ai', text: msgObj.media ? 'Foto/videomu sudah masuk nih! Saat ini Bang Domi sedang berjalan dalam Mode Lokal.' : local.text, source: navigator.onLine === false ? 'Mode Offline' : local.source });
+          const lm = LOCAL_AI_MSG[getAppLang()] || LOCAL_AI_MSG.en;
+          state.chat.push({ role: 'ai', text: msgObj.media ? lm.mediaNote : local.text, source: navigator.onLine === false ? lm.offline : local.source });
           saveState(); renderAIPage(); return;
         }
         isAiBusy = true; document.getElementById('aiSendBtn').disabled = true; renderChatMessages();
@@ -4692,20 +5649,20 @@ ${state.aiSettings.includeContext ? `Konteks keuangan live (pakai kalau relevan)
       function exportCSV() {
         const rows = state.transactions.slice().sort((a, b) => (b.date || '').localeCompare(a.date || ''))
           .map(t => [t.date, t.type === 'income' ? 'Pemasukan' : 'Pengeluaran', `"${String(t.category || '').replace(/"/g, '""')}"`, `"${String(t.desc || '').replace(/"/g, '""')}"`, Number(t.amount) || 0].join(','));
-        downloadFile(`neraca-transaksi-${getTodayISO()}.csv`, '\uFEFFTanggal,Jenis,Kategori,Deskripsi,Nominal\n' + rows.join('\n'), 'text/csv;charset=utf-8;');
+        downloadFile(`daku-transaksi-${getTodayISO()}.csv`, '\uFEFFTanggal,Jenis,Kategori,Deskripsi,Nominal\n' + rows.join('\n'), 'text/csv;charset=utf-8;');
         showToast('Riwayat transaksi diekspor ke CSV.');
       }
 
       function exportJSON() {
         const safe = JSON.parse(JSON.stringify(state));
         if (safe.aiSettings) safe.aiSettings.apiKey = '';
-        downloadFile(`neraca-backup-${getTodayISO()}.json`, JSON.stringify(safe, null, 2), 'application/json;charset=utf-8;');
+        downloadFile(`daku-backup-${getTodayISO()}.json`, JSON.stringify(safe, null, 2), 'application/json;charset=utf-8;');
         showToast('Backup JSON diunduh.');
       }
 
       function copyAllocationSummary() {
         const p = getActivePercentages(), inc = Math.max(0, Number(state.allocation.income) || 0);
-        const txt = [`Alokasi Keuangan Dompetin (${state.allocation.method})`, `Pemasukan: ${formatRupiah(inc)}`, '']
+        const txt = [`Alokasi Keuangan Daku (${state.allocation.method})`, `Pemasukan: ${formatRupiah(inc)}`, '']
           .concat(BUCKET_META.map(b => `- ${b.label} (${p[b.key] || 0}%): ${formatRupiah((inc * (p[b.key] || 0)) / 100)}`)).join('\n');
         if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(() => showToast('Ringkasan disalin.')).catch(() => fallbackCopy(txt));
         else fallbackCopy(txt);
@@ -5018,12 +5975,12 @@ ${state.aiSettings.includeContext ? `Konteks keuangan live (pakai kalau relevan)
             showToast('Akun dihapus.');
           });
         });
-        window.addEventListener('online', () => { updateNetworkUI(); showToast('Kembali online. Memperbarui data pasar...'); fetchMarketData(true); });
+        window.addEventListener('online', () => { updateNetworkUI(); const lm = LOCAL_AI_MSG[getAppLang()] || LOCAL_AI_MSG.en; showToast(lm.netOn); fetchMarketData(true); if (currentPage === 'ai') renderAIPage(); });
         if (navigator.onLine !== false) setTimeout(() => fetchMarketData(true), 600);
         setInterval(() => {
           if (navigator.onLine !== false && document.visibilityState === 'visible') fetchMarketData(true);
         }, 60000);
-        window.addEventListener('offline', () => { updateNetworkUI(); showToast('Mode Offline aktif. Data tetap tersimpan lokal.', 'warn'); if (currentPage === 'market') renderMarket(); });
+        window.addEventListener('offline', () => { updateNetworkUI(); const lm = LOCAL_AI_MSG[getAppLang()] || LOCAL_AI_MSG.en; showToast(lm.netOff, 'warn'); if (currentPage === 'market') renderMarket(); if (currentPage === 'ai') renderAIPage(); });
         window.addEventListener('resize', () => { if (currentPage === 'overview') renderOverview(); if (currentPage === 'allocation') renderAllocation(); });
 
         const today = getTodayISO();
@@ -5417,7 +6374,7 @@ ${state.aiSettings.includeContext ? `Konteks keuangan live (pakai kalau relevan)
         });
         const apiForm = document.getElementById('apiSettingsForm');
         if (apiForm) apiForm.addEventListener('submit', () => setTimeout(syncSettingsAiBadge, 30));
-        const clrApi = document.getElementById('btnClearApi');
+        const clrApi = document.getElementById('btnClearApiKey');
         if (clrApi) clrApi.addEventListener('click', () => setTimeout(syncSettingsAiBadge, 30));
         renderMonthlyBudget();
         renderCompoundSim();
@@ -5482,8 +6439,170 @@ ${state.aiSettings.includeContext ? `Konteks keuangan live (pakai kalau relevan)
         syncBodyScrollLock();
       })();
 
+
+      function renderDebts() {
+        const listEl = document.getElementById('debtsList');
+        if (!listEl) return;
+        const debts = Array.isArray(state.debts) ? state.debts : [];
+        let totPiutang = 0, totUtang = 0;
+        debts.forEach(d => {
+          if (d.paid) return;
+          if (d.type === 'piutang') totPiutang += Number(d.amount) || 0;
+          else totUtang += Number(d.amount) || 0;
+        });
+        const pBadge = document.getElementById('totalPiutangBadge');
+        const uBadge = document.getElementById('totalUtangBadge');
+        if (pBadge) pBadge.textContent = `Piutang: ${formatRupiah(totPiutang)}`;
+        if (uBadge) uBadge.textContent = `Utang: ${formatRupiah(totUtang)}`;
+        if (!debts.length) {
+          const emptyDebtTxt = ({id:'Belum ada catatan utang atau piutang.',en:'No debt or receivable records yet.',vi:'Chưa có ghi chép nợ hoặc cho vay.',ja:'借入・貸付の記録はまだありません。',zh:'暂无借贷记录。',ms:'Belum ada rekod hutang atau piutang.',ar:'لا توجد سجلات ديون بعد.',th:'ยังไม่มีบันทึกหนี้สิน',tl:'Wala pang tala ng utang o pautang.'})[getAppLang()] || 'No records yet.';
+          listEl.innerHTML = `<div style="font-size:12px;color:var(--ink-muted);padding:10px 2px;">${emptyDebtTxt}</div>`;
+          return;
+        }
+        listEl.innerHTML = debts.map(d => {
+          const isPiutang = d.type === 'piutang';
+          const badge = d.paid
+            ? '<span class="kpi-badge up">Lunas</span>'
+            : (isPiutang ? '<span class="kpi-badge up">Piutang</span>' : '<span class="kpi-badge down">Utang</span>');
+          const dueTxt = d.due ? ` · Tempo ${d.due}` : '';
+          return `
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,0.035);border:1px solid rgba(255,255,255,0.08);opacity:${d.paid ? '0.62' : '1'};">
+              <div style="min-width:0;flex:1;">
+                <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <strong style="color:#fff;font-size:13px;${d.paid ? 'text-decoration:line-through;' : ''}">${escapeHtml(d.person)}</strong>
+                  ${badge}
+                </div>
+                <div style="font-size:11.5px;color:var(--ink-muted);margin-top:2px;" class="tabular">${formatRupiah(d.amount)}${dueTxt}</div>
+              </div>
+              <div style="display:flex;gap:6px;">
+                <button type="button" class="btn btn-sm" data-debt-toggle="${d.id}">${d.paid ? 'Batal' : 'Lunas'}</button>
+                <button type="button" class="btn btn-sm" data-debt-del="${d.id}" style="color:#FB7185;">Hapus</button>
+              </div>
+            </div>`;
+        }).join('');
+      }
+
+      function renderEfZakat() {
+        const expEl = document.getElementById('efExpense');
+        const stEl = document.getElementById('efStatus');
+        const wEl = document.getElementById('zkWealth');
+        const gEl = document.getElementById('zkGoldPrice');
+        if (!expEl || !stEl || !wEl || !gEl) return;
+        const exp = Math.max(0, Number(expEl.value) || 0);
+        const mult = Math.max(1, Number(stEl.value) || 6);
+        const wealth = Math.max(0, Number(wEl.value) || 0);
+        const gold = Math.max(1, Number(gEl.value) || 1850000);
+        const efTarget = exp * mult;
+        const nisab = gold * 85;
+        const wajib = wealth >= nisab && wealth > 0;
+        const zakat = wajib ? Math.round(wealth * 0.025) : 0;
+        const efOut = document.getElementById('efTargetVal');
+        const niOut = document.getElementById('zkNisabVal');
+        const zkOut = document.getElementById('zkDueVal');
+        const zkLbl = document.getElementById('zkStatusLbl');
+        if (efOut) efOut.textContent = formatRupiah(Math.round(efTarget));
+        if (niOut) niOut.textContent = formatRupiah(Math.round(nisab));
+        if (zkOut) zkOut.textContent = wajib ? formatRupiah(zakat) : 'Belum Wajib';
+        if (zkLbl) zkLbl.textContent = wajib ? 'Wajib Zakat Maal (2,5%)' : 'Estimasi Zakat Maal (Di Bawah Nisab)';
+      }
+
+      function initV102Features() {
+        // Transfer modal
+        const tfModal = document.getElementById('transferModal');
+        const closeTf = () => { if (tfModal) tfModal.classList.add('hidden'); };
+        const openTfBtn = document.getElementById('btnOpenTransfer');
+        if (openTfBtn && tfModal) {
+          openTfBtn.addEventListener('click', () => {
+            const ws = Array.isArray(state.wallets) ? state.wallets : [];
+            if (ws.length < 2) { showToast('Minimal perlu 2 dompet untuk transfer.', 'warn'); return; }
+            const opts = ws.map(w => `<option value="${w.id}">${escapeHtml(w.name)} (${escapeHtml(w.type)})</option>`).join('');
+            const fromSel = document.getElementById('tfFromWallet');
+            const toSel = document.getElementById('tfToWallet');
+            fromSel.innerHTML = opts;
+            toSel.innerHTML = opts;
+            if (ws.length >= 2) toSel.selectedIndex = 1;
+            document.getElementById('tfAmount').value = '';
+            document.getElementById('tfNote').value = '';
+            tfModal.classList.remove('hidden');
+          });
+        }
+        const closeBtn = document.getElementById('closeTransferModal');
+        const cancelBtn = document.getElementById('cancelTransferModal');
+        if (closeBtn) closeBtn.addEventListener('click', closeTf);
+        if (cancelBtn) cancelBtn.addEventListener('click', closeTf);
+        if (tfModal) tfModal.addEventListener('click', e => { if (e.target === tfModal) closeTf(); });
+
+        const tfForm = document.getElementById('transferForm');
+        if (tfForm) {
+          tfForm.addEventListener('submit', e => {
+            e.preventDefault();
+            const fromId = document.getElementById('tfFromWallet').value;
+            const toId = document.getElementById('tfToWallet').value;
+            const amt = Math.round(Number(document.getElementById('tfAmount').value) || 0);
+            if (fromId === toId) { showToast('Dompet asal dan tujuan tidak boleh sama.', 'warn'); return; }
+            if (amt <= 0) { showToast('Masukkan nominal transfer yang valid.', 'warn'); return; }
+            const wFrom = state.wallets.find(w => w.id === fromId);
+            const wTo = state.wallets.find(w => w.id === toId);
+            if (!wFrom || !wTo) return;
+            wFrom.initialBalance = (Number(wFrom.initialBalance) || 0) - amt;
+            wTo.initialBalance = (Number(wTo.initialBalance) || 0) + amt;
+            saveState();
+            if (typeof renderWalletsPage === 'function') renderWalletsPage();
+            renderOverview();
+            closeTf();
+            showToast(`Transfer ${formatRupiah(amt)} dari ${wFrom.name} ke ${wTo.name} berhasil.`);
+          });
+        }
+
+        // Debts tracker
+        const debtForm = document.getElementById('debtForm');
+        if (debtForm) {
+          debtForm.addEventListener('submit', e => {
+            e.preventDefault();
+            const type = document.getElementById('debtType').value;
+            const person = document.getElementById('debtPerson').value.trim();
+            const amount = Math.round(Number(document.getElementById('debtAmount').value) || 0);
+            const due = document.getElementById('debtDue').value || '';
+            if (!person || amount <= 0) { showToast('Lengkapi nama dan nominal.', 'warn'); return; }
+            state.debts = Array.isArray(state.debts) ? state.debts : [];
+            state.debts.unshift({ id: 'debt-' + Date.now(), type, person, amount, due, paid: false });
+            saveState();
+            debtForm.reset();
+            renderDebts();
+            showToast('Catatan utang/piutang disimpan.');
+          });
+        }
+        const debtsList = document.getElementById('debtsList');
+        if (debtsList) {
+          debtsList.addEventListener('click', e => {
+            const tog = e.target.closest('[data-debt-toggle]');
+            const del = e.target.closest('[data-debt-del]');
+            if (tog) {
+              const item = (state.debts || []).find(x => x.id === tog.dataset.debtToggle);
+              if (item) { item.paid = !item.paid; saveState(); renderDebts(); }
+            } else if (del) {
+              state.debts = (state.debts || []).filter(x => x.id !== del.dataset.debtDel);
+              saveState();
+              renderDebts();
+              showToast('Catatan dihapus.');
+            }
+          });
+        }
+
+        // Emergency Fund & Zakat Maal calculator
+        ['efExpense', 'efStatus', 'zkWealth', 'zkGoldPrice'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.addEventListener('input', renderEfZakat);
+          if (el) el.addEventListener('change', renderEfZakat);
+        });
+
+        renderDebts();
+        renderEfZakat();
+      }
+
       initEvents();
       initExtraFeatures();
+      initV102Features();
       renderCurrentPage();
     })();
   </script>
